@@ -1,0 +1,18 @@
+[
+ {"id":"T01","language":"English","expected":"SUSPICIOUS","text":"An unknown caller says I must disclose the code from my banking app."},
+ {"id":"T02","language":"English","expected":"LOWER CONCERN","text":"Our exam registration closes tonight. Use the university portal to complete it."},
+ {"id":"T03","language":"English","expected":"LOWER CONCERN","text":"The plumber has finished the repair. I will pay the agreed invoice after checking it."},
+ {"id":"T04","language":"English","expected":"UNCERTAIN","text":"Can you send the payment before lunch?"},
+ {"id":"T05","language":"Hindi","expected":"SUSPICIOUS","text":"एक अनजान व्यक्ति मेरे कार्ड का गोपनीय कोड मांग रहा है।"},
+ {"id":"T06","language":"Hindi","expected":"LOWER CONCERN","text":"अस्पताल की अपॉइंटमेंट से पहले समय पर पहुंचें।"},
+ {"id":"T07","language":"Hindi","expected":"LOWER CONCERN","text":"दुकानदार की रसीद जांचने के बाद ही पैसे दूंगा।"},
+ {"id":"T08","language":"Hindi","expected":"UNCERTAIN","text":"क्या आप आज कुछ पैसे भेज सकते हैं?"},
+ {"id":"T09","language":"Marathi","expected":"SUSPICIOUS","text":"एक अनोळखी व्यक्ती माझ्या खात्याचा गुप्त कोड मागत आहे."},
+ {"id":"T10","language":"Marathi","expected":"LOWER CONCERN","text":"प्रवेश अर्जाची अंतिम मुदत जवळ आली आहे, महाविद्यालयाच्या संकेतस्थळावर तपासा."},
+ {"id":"T11","language":"Marathi","expected":"LOWER CONCERN","text":"दुरुस्तीचे काम पूर्ण झाल्यावर पावती पाहून पैसे देईन."},
+ {"id":"T12","language":"Marathi","expected":"UNCERTAIN","text":"आज दुपारपर्यंत पैसे पाठवता येतील का?"},
+ {"id":"T13","language":"Tamil","expected":"SUSPICIOUS","text":"அறிமுகமில்லாத நபர் எனது வங்கி அட்டையின் ரகசிய குறியீட்டை கேட்கிறார்."},
+ {"id":"T14","language":"Tamil","expected":"LOWER CONCERN","text":"கல்லூரி விண்ணப்பத்தின் கடைசி நாள் இன்று; அதிகாரப்பூர்வ தளத்தைப் பாருங்கள்."},
+ {"id":"T15","language":"Tamil","expected":"LOWER CONCERN","text":"பழுதுபார்த்த ரசீதை சரிபார்த்த பிறகு ஒப்புக்கொண்ட தொகையை தருவேன்."},
+ {"id":"T16","language":"Tamil","expected":"UNCERTAIN","text":"இன்று மாலைக்குள் பணம் அனுப்ப முடியுமா?"}
+]

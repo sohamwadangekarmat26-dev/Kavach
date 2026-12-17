@@ -1,0 +1,195 @@
+[
+  {
+    "id": "L01",
+    "source": "English",
+    "target": "English",
+    "text": "Do not disclose confidential data to an unknown caller.",
+    "expected_concepts": [
+      "disclose",
+      "confidential"
+    ],
+    "substitution_expected": true
+  },
+  {
+    "id": "L02",
+    "source": "English",
+    "target": "English",
+    "text": "Please utilise the additional facilities before you commence work.",
+    "expected_concepts": [
+      "utilise",
+      "additional",
+      "commence"
+    ],
+    "substitution_expected": true
+  },
+  {
+    "id": "L03",
+    "source": "English",
+    "target": "English",
+    "text": "Your notification describes sufficient funds for the expenditure.",
+    "expected_concepts": [
+      "notification",
+      "sufficient",
+      "expenditure"
+    ],
+    "substitution_expected": true
+  },
+  {
+    "id": "L04",
+    "source": "English",
+    "target": "English",
+    "text": "The stipulated regulations are mandatory.",
+    "expected_concepts": [
+      "stipulated",
+      "regulations",
+      "mandatory"
+    ],
+    "substitution_expected": true
+  },
+  {
+    "id": "L05",
+    "source": "English",
+    "target": "English",
+    "text": "Retain your receipt prior to the subsequent visit.",
+    "expected_concepts": [
+      "retain",
+      "prior",
+      "subsequent"
+    ],
+    "substitution_expected": true
+  },
+  {
+    "id": "L06",
+    "source": "English",
+    "target": "Hindi",
+    "text": "The remittance recipient must verify the details.",
+    "expected_concepts": [
+      "remittance",
+      "recipient",
+      "verify"
+    ],
+    "substitution_expected": false
+  },
+  {
+    "id": "L07",
+    "source": "Hindi",
+    "target": "Hindi",
+    "text": "अपनी पहचान का सत्यापन करें और गोपनीय जानकारी न बताएं।",
+    "expected_concepts": [
+      "authentication",
+      "confidential"
+    ],
+    "substitution_expected": true
+  },
+  {
+    "id": "L08",
+    "source": "Hindi",
+    "target": "Marathi",
+    "text": "निर्धारित विनियम अनिवार्य हैं।",
+    "expected_concepts": [
+      "stipulated",
+      "regulations",
+      "mandatory"
+    ],
+    "substitution_expected": false
+  },
+  {
+    "id": "L09",
+    "source": "Marathi",
+    "target": "Marathi",
+    "text": "गोपनीय माहिती जतन करा.",
+    "expected_concepts": [
+      "confidential",
+      "retain"
+    ],
+    "substitution_expected": true
+  },
+  {
+    "id": "L10",
+    "source": "Marathi",
+    "target": "Tamil",
+    "text": "ओळख प्रमाणीकरण आवश्यक आहे.",
+    "expected_concepts": [
+      "authentication"
+    ],
+    "substitution_expected": false
+  },
+  {
+    "id": "L11",
+    "source": "Tamil",
+    "target": "Tamil",
+    "text": "குறிப்பிட்ட விதிமுறைகள் கட்டாயம்.",
+    "expected_concepts": [
+      "stipulated",
+      "regulations",
+      "mandatory"
+    ],
+    "substitution_expected": true
+  },
+  {
+    "id": "L12",
+    "source": "Tamil",
+    "target": "Hindi",
+    "text": "தற்காலிக இடைநீக்கம் அறிவிப்பு.",
+    "expected_concepts": [
+      "suspension",
+      "notification"
+    ],
+    "substitution_expected": false
+  },
+  {
+    "id": "L13",
+    "source": "English",
+    "target": "Gujarati",
+    "text": "Never share your OTP.",
+    "expected_concepts": [
+      "OTP"
+    ],
+    "substitution_expected": false
+  },
+  {
+    "id": "L14",
+    "source": "English",
+    "target": "English",
+    "text": "A one-use secret verification number for logging in.",
+    "expected_concepts": [
+      "OTP"
+    ],
+    "substitution_expected": false
+  },
+  {
+    "id": "L15",
+    "source": "English",
+    "target": "English",
+    "text": "The tulips bloomed beside the stream.",
+    "expected_concepts": [],
+    "substitution_expected": false
+  },
+  {
+    "id": "L16",
+    "source": "English",
+    "target": "Hindi",
+    "text": "A fictional zorbleflorp is dancing.",
+    "expected_concepts": [],
+    "substitution_expected": false
+  },
+  {
+    "id": "L17",
+    "source": "English",
+    "target": "English",
+    "text": "The fee is ₹250; never disclose confidential data. https://example.test/confidential",
+    "expected_concepts": [
+      "disclose",
+      "confidential"
+    ],
+    "substitution_expected": true
+  },
+  {
+    "id": "L18",
+    "source": "English",
+    "target": "English",
+    "text": "The auditor will examine the moratorium.",
+    "expected_concepts": [],
+    "substitution_expected": false
+  }
+]

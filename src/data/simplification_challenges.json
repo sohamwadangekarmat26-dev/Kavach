@@ -1,0 +1,138 @@
+[
+  {
+    "id": "S01",
+    "source_language": "English",
+    "target_language": "English",
+    "text": "A temporary security number that expires after signing in",
+    "expected_topics": [
+      "OTP"
+    ]
+  },
+  {
+    "id": "S02",
+    "source_language": "English",
+    "target_language": "Hindi",
+    "text": "The process of confirming who a bank customer is",
+    "expected_topics": [
+      "KYC"
+    ]
+  },
+  {
+    "id": "S03",
+    "source_language": "Hindi",
+    "target_language": "Hindi",
+    "text": "पहचान साबित करने के लिए बैंक में दस्तावेजों की जाँच",
+    "expected_topics": [
+      "KYC"
+    ]
+  },
+  {
+    "id": "S04",
+    "source_language": "Hindi",
+    "target_language": "Tamil",
+    "text": "किसी वेबसाइट का इंटरनेट पर पता",
+    "expected_topics": [
+      "URL"
+    ]
+  },
+  {
+    "id": "S05",
+    "source_language": "Marathi",
+    "target_language": "Marathi",
+    "text": "खात्यात प्रवेश करण्यासाठी एकदाच वापरला जाणारा पडताळणी क्रमांक",
+    "expected_topics": [
+      "OTP"
+    ]
+  },
+  {
+    "id": "S06",
+    "source_language": "Marathi",
+    "target_language": "English",
+    "text": "बनावट वेबसाइटद्वारे लोकांची गोपनीय माहिती मिळवण्याचा फसवा प्रयत्न",
+    "expected_topics": [
+      "phishing"
+    ]
+  },
+  {
+    "id": "S07",
+    "source_language": "Tamil",
+    "target_language": "Tamil",
+    "text": "வங்கி அட்டையில் உள்ள பாதுகாப்பு எண்",
+    "expected_topics": [
+      "CVV"
+    ]
+  },
+  {
+    "id": "S08",
+    "source_language": "Tamil",
+    "target_language": "Bengali",
+    "text": "இணையத்தில் ஒரு பக்கத்தின் முகவரி",
+    "expected_topics": [
+      "URL"
+    ]
+  },
+  {
+    "id": "S09",
+    "source_language": "Gujarati",
+    "target_language": "Hindi",
+    "text": "બેંક ગ્રાહકની ઓળખ ચકાસવાની પ્રક્રિયા",
+    "expected_topics": [
+      "KYC"
+    ]
+  },
+  {
+    "id": "S10",
+    "source_language": "Bengali",
+    "target_language": "Marathi",
+    "text": "অন্য কাউকে গোপন লগইন কোড দেবেন না",
+    "expected_topics": [
+      "protect_credentials"
+    ]
+  },
+  {
+    "id": "S11",
+    "source_language": "Telugu",
+    "target_language": "English",
+    "text": "డబ్బు పంపే ముందు తెలిసిన వ్యక్తిని సంప్రదించి వివరాలు నిర్ధారించుకోండి",
+    "expected_topics": [
+      "verify_payment"
+    ]
+  },
+  {
+    "id": "S12",
+    "source_language": "English",
+    "target_language": "Tamil",
+    "text": "Deceptive sites pretend to be trustworthy so that they can steal personal information",
+    "expected_topics": [
+      "phishing"
+    ]
+  },
+  {
+    "id": "S13",
+    "source_language": "English",
+    "target_language": "English",
+    "text": "The garden has purple flowers and butterflies.",
+    "expected_topics": []
+  },
+  {
+    "id": "S14",
+    "source_language": "Hindi",
+    "target_language": "Marathi",
+    "text": "आज मौसम सुहावना है और आसमान साफ है।",
+    "expected_topics": []
+  },
+  {
+    "id": "S15",
+    "source_language": "Marathi",
+    "target_language": "Tamil",
+    "text": "आज ग्रंथालयात कविता वाचनाचा कार्यक्रम आहे.",
+    "expected_topics": []
+  },
+  {
+    "id": "S16",
+    "source_language": "Tamil",
+    "target_language": "Hindi",
+    "text": "நேற்று மாலை மழை பெய்தது.",
+    "expected_topics": []
+  }
+]

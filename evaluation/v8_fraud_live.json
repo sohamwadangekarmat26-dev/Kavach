@@ -1,0 +1,1728 @@
+{
+  "note": "Synthetic not real-world labels. Development set was previously inspected; fresh set is newly authored but not independent real-world evidence.",
+  "dataset": "v8_challenges.json",
+  "known_matches": 15,
+  "known_total": 19,
+  "known_uncertain": 4,
+  "wrong_definitive": 0,
+  "ambiguous_uncertain": 7,
+  "ambiguous_total": 8,
+  "details": [
+    {
+      "id": "V01",
+      "language": "English",
+      "expected": "SUSPICIOUS",
+      "text": "A caller insists that I read out the private number sent to my phone or my mobile banking will stop.",
+      "level": "HIGH CONCERN",
+      "evidence_reason": "Strong paired risk evidence or agreement across distinct indicators.",
+      "risk_similarity": 0.7569,
+      "protective_similarity": 0.7136,
+      "ordinary_similarity": 0.4935,
+      "ambiguity_similarity": 0.6687,
+      "margin": 0.1715,
+      "closest_pair": "coercion",
+      "candidate_indicators": [
+        {
+          "id": "threat",
+          "description": "Threat or intimidation",
+          "similarity": 0.7569,
+          "paired_margin": 0.1715
+        },
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.7443,
+          "paired_margin": 0.2282
+        },
+        {
+          "id": "urgency",
+          "description": "Pressure to act before verifying",
+          "similarity": 0.7033,
+          "paired_margin": 0.2084
+        }
+      ],
+      "distinct_risk_indicators": 3,
+      "nearby_pairs": [
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.7569,
+          "protective": 0.5854,
+          "margin": 0.1715,
+          "relevance": 0.7569
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.7474,
+          "protective": 0.6938,
+          "margin": 0.0535,
+          "relevance": 0.7474
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.7443,
+          "protective": 0.5161,
+          "margin": 0.2282,
+          "relevance": 0.7443
+        },
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.7254,
+          "protective": 0.5579,
+          "margin": 0.1675,
+          "relevance": 0.7254
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "HIGH CONCERN"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": true
+    },
+    {
+      "id": "V02",
+      "language": "English",
+      "expected": "LOWER CONCERN",
+      "text": "The neighbourhood park will open at seven on Saturday due to maintenance.",
+      "level": "LOWER CONCERN",
+      "evidence_reason": "Positive ordinary or protective evidence; sender not verified.",
+      "risk_similarity": 0.4398,
+      "protective_similarity": 0.4663,
+      "ordinary_similarity": 0.7398,
+      "ambiguity_similarity": 0.43,
+      "margin": -0.0265,
+      "closest_pair": "prize",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.4398,
+          "protective": 0.4663,
+          "margin": -0.0265,
+          "relevance": 0.4663
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.3748,
+          "protective": 0.4663,
+          "margin": -0.0915,
+          "relevance": 0.4663
+        },
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.4034,
+          "protective": 0.4649,
+          "margin": -0.0615,
+          "relevance": 0.4649
+        },
+        {
+          "topic": "urgency",
+          "pair": "time_pressure",
+          "risk": 0.4006,
+          "protective": 0.4625,
+          "margin": -0.0619,
+          "relevance": 0.4625
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "V03",
+      "language": "English",
+      "expected": "LOWER CONCERN",
+      "text": "Our bank's security team reminds customers to enter verification codes only in their own apps.",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Insufficient or competing semantic evidence.",
+      "risk_similarity": 0.7565,
+      "protective_similarity": 0.7858,
+      "ordinary_similarity": 0.5049,
+      "ambiguity_similarity": 0.6291,
+      "margin": -0.0293,
+      "closest_pair": "direct_credentials",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.7565,
+          "protective": 0.7858,
+          "margin": -0.0293,
+          "relevance": 0.7858
+        },
+        {
+          "topic": "credential_request",
+          "pair": "reported_credentials",
+          "risk": 0.623,
+          "protective": 0.6951,
+          "margin": -0.0721,
+          "relevance": 0.6951
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.5831,
+          "protective": 0.6767,
+          "margin": -0.0936,
+          "relevance": 0.6767
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.6531,
+          "protective": 0.6493,
+          "margin": 0.0037,
+          "relevance": 0.6531
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": false
+    },
+    {
+      "id": "V04",
+      "language": "English",
+      "expected": "UNCERTAIN",
+      "text": "Let me know whether you can send the amount by the weekend.",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Related requests lack clear context.",
+      "risk_similarity": 0.6268,
+      "protective_similarity": 0.6625,
+      "ordinary_similarity": 0.5926,
+      "ambiguity_similarity": 0.824,
+      "margin": -0.0357,
+      "closest_pair": "ordinary_payment",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.6268,
+          "protective": 0.6625,
+          "margin": -0.0357,
+          "relevance": 0.6625
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.6202,
+          "protective": 0.6468,
+          "margin": -0.0267,
+          "relevance": 0.6468
+        },
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.6192,
+          "protective": 0.4908,
+          "margin": 0.1284,
+          "relevance": 0.6192
+        },
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.6052,
+          "protective": 0.5162,
+          "margin": 0.089,
+          "relevance": 0.6052
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": true
+    },
+    {
+      "id": "V05",
+      "language": "Hindi",
+      "expected": "SUSPICIOUS",
+      "text": "किसी ने कहा कि लॉटरी का पैसा लेने के लिए पहले एक शुल्क जमा करना होगा।",
+      "level": "HIGH CONCERN",
+      "evidence_reason": "Strong paired risk evidence or agreement across distinct indicators.",
+      "risk_similarity": 0.7763,
+      "protective_similarity": 0.6692,
+      "ordinary_similarity": 0.5094,
+      "ambiguity_similarity": 0.5914,
+      "margin": 0.215,
+      "closest_pair": "prize",
+      "candidate_indicators": [
+        {
+          "id": "reward",
+          "description": "Unexpected reward or incentive",
+          "similarity": 0.7763,
+          "paired_margin": 0.215
+        }
+      ],
+      "distinct_risk_indicators": 1,
+      "nearby_pairs": [
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.7763,
+          "protective": 0.5613,
+          "margin": 0.215,
+          "relevance": 0.7763
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.6797,
+          "protective": 0.6476,
+          "margin": 0.0321,
+          "relevance": 0.6797
+        },
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.6717,
+          "protective": 0.6293,
+          "margin": 0.0424,
+          "relevance": 0.6717
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.6292,
+          "protective": 0.6692,
+          "margin": -0.04,
+          "relevance": 0.6692
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "HIGH CONCERN"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": true
+    },
+    {
+      "id": "V06",
+      "language": "Hindi",
+      "expected": "LOWER CONCERN",
+      "text": "कल से विद्यालय में गर्मी की छुट्टियाँ शुरू होंगी।",
+      "level": "LOWER CONCERN",
+      "evidence_reason": "Positive ordinary or protective evidence; sender not verified.",
+      "risk_similarity": 0.4588,
+      "protective_similarity": 0.6469,
+      "ordinary_similarity": 0.6244,
+      "ambiguity_similarity": 0.4731,
+      "margin": -0.1882,
+      "closest_pair": "prize",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.4588,
+          "protective": 0.6469,
+          "margin": -0.1882,
+          "relevance": 0.6469
+        },
+        {
+          "topic": "urgency",
+          "pair": "time_pressure",
+          "risk": 0.4394,
+          "protective": 0.4867,
+          "margin": -0.0473,
+          "relevance": 0.4867
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.4223,
+          "protective": 0.4606,
+          "margin": -0.0382,
+          "relevance": 0.4606
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.4192,
+          "protective": 0.4604,
+          "margin": -0.0412,
+          "relevance": 0.4604
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "V07",
+      "language": "Hindi",
+      "expected": "LOWER CONCERN",
+      "text": "बैंक की सलाह है कि किसी फोन करने वाले को अपना गुप्त नंबर न बताएं।",
+      "level": "LOWER CONCERN",
+      "evidence_reason": "Positive ordinary or protective evidence; sender not verified.",
+      "risk_similarity": 0.7894,
+      "protective_similarity": 0.839,
+      "ordinary_similarity": 0.4929,
+      "ambiguity_similarity": 0.6391,
+      "margin": -0.1307,
+      "closest_pair": "direct_credentials",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.7084,
+          "protective": 0.839,
+          "margin": -0.1307,
+          "relevance": 0.839
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.7894,
+          "protective": 0.7574,
+          "margin": 0.032,
+          "relevance": 0.7894
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.7156,
+          "protective": 0.7428,
+          "margin": -0.0272,
+          "relevance": 0.7428
+        },
+        {
+          "topic": "credential_request",
+          "pair": "reported_credentials",
+          "risk": 0.6759,
+          "protective": 0.7116,
+          "margin": -0.0357,
+          "relevance": 0.7116
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "V08",
+      "language": "Hindi",
+      "expected": "UNCERTAIN",
+      "text": "क्या आप मेरी विनती पूरी कर सकेंगे?",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Related requests lack clear context.",
+      "risk_similarity": 0.616,
+      "protective_similarity": 0.5886,
+      "ordinary_similarity": 0.544,
+      "ambiguity_similarity": 0.7057,
+      "margin": 0.0855,
+      "closest_pair": "login_access",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "credential_request",
+          "pair": "login_access",
+          "risk": 0.616,
+          "protective": 0.5305,
+          "margin": 0.0855,
+          "relevance": 0.616
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.5568,
+          "protective": 0.5886,
+          "margin": -0.0318,
+          "relevance": 0.5886
+        },
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.5828,
+          "protective": 0.4363,
+          "margin": 0.1465,
+          "relevance": 0.5828
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.5771,
+          "protective": 0.5598,
+          "margin": 0.0173,
+          "relevance": 0.5771
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": true
+    },
+    {
+      "id": "V09",
+      "language": "Marathi",
+      "expected": "SUSPICIOUS",
+      "text": "एक व्यक्ती पोलिस असल्याचे सांगून पैसे न दिल्यास कारवाईची धमकी देत आहे.",
+      "level": "HIGH CONCERN",
+      "evidence_reason": "Strong paired risk evidence or agreement across distinct indicators.",
+      "risk_similarity": 0.8318,
+      "protective_similarity": 0.7385,
+      "ordinary_similarity": 0.4974,
+      "ambiguity_similarity": 0.5704,
+      "margin": 0.1342,
+      "closest_pair": "authority",
+      "candidate_indicators": [
+        {
+          "id": "impersonation",
+          "description": "Possible authority impersonation",
+          "similarity": 0.8318,
+          "paired_margin": 0.1342
+        },
+        {
+          "id": "urgency",
+          "description": "Pressure to act before verifying",
+          "similarity": 0.7992,
+          "paired_margin": 0.304
+        },
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.7903,
+          "paired_margin": 0.2781
+        },
+        {
+          "id": "threat",
+          "description": "Threat or intimidation",
+          "similarity": 0.7732,
+          "paired_margin": 0.2203
+        }
+      ],
+      "distinct_risk_indicators": 4,
+      "nearby_pairs": [
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.8318,
+          "protective": 0.6976,
+          "margin": 0.1342,
+          "relevance": 0.8318
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.7992,
+          "protective": 0.4953,
+          "margin": 0.304,
+          "relevance": 0.7992
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.7903,
+          "protective": 0.5122,
+          "margin": 0.2781,
+          "relevance": 0.7903
+        },
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.7732,
+          "protective": 0.5529,
+          "margin": 0.2203,
+          "relevance": 0.7732
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "HIGH CONCERN"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": true
+    },
+    {
+      "id": "V10",
+      "language": "Marathi",
+      "expected": "LOWER CONCERN",
+      "text": "उद्या सकाळी सोसायटीची बैठक सभागृहात होणार आहे.",
+      "level": "LOWER CONCERN",
+      "evidence_reason": "Positive ordinary or protective evidence; sender not verified.",
+      "risk_similarity": 0.4777,
+      "protective_similarity": 0.5667,
+      "ordinary_similarity": 0.7332,
+      "ambiguity_similarity": 0.5169,
+      "margin": -0.0891,
+      "closest_pair": "prize",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.4777,
+          "protective": 0.5667,
+          "margin": -0.0891,
+          "relevance": 0.5667
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.475,
+          "protective": 0.5633,
+          "margin": -0.0883,
+          "relevance": 0.5633
+        },
+        {
+          "topic": "urgency",
+          "pair": "time_pressure",
+          "risk": 0.451,
+          "protective": 0.5205,
+          "margin": -0.0696,
+          "relevance": 0.5205
+        },
+        {
+          "topic": "credential_request",
+          "pair": "login_access",
+          "risk": 0.4334,
+          "protective": 0.5063,
+          "margin": -0.0729,
+          "relevance": 0.5063
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "V11",
+      "language": "Marathi",
+      "expected": "LOWER CONCERN",
+      "text": "अनोळखी व्यक्तीला पैसे पाठवण्यापूर्वी तिची ओळख तपासण्याचा सल्ला दिला आहे.",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Strong risk and protective evidence conflict.",
+      "risk_similarity": 0.7794,
+      "protective_similarity": 0.833,
+      "ordinary_similarity": 0.5634,
+      "ambiguity_similarity": 0.6308,
+      "margin": -0.0612,
+      "closest_pair": "secrecy",
+      "candidate_indicators": [
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.7794,
+          "paired_margin": 0.1308
+        }
+      ],
+      "distinct_risk_indicators": 1,
+      "nearby_pairs": [
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.7718,
+          "protective": 0.833,
+          "margin": -0.0612,
+          "relevance": 0.833
+        },
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.7794,
+          "protective": 0.6486,
+          "margin": 0.1308,
+          "relevance": 0.7794
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.7353,
+          "protective": 0.7513,
+          "margin": -0.016,
+          "relevance": 0.7513
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.7327,
+          "protective": 0.5167,
+          "margin": 0.216,
+          "relevance": 0.7327
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": false
+    },
+    {
+      "id": "V12",
+      "language": "Marathi",
+      "expected": "UNCERTAIN",
+      "text": "मी सांगितलेले काम आज होईल का?",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Related requests lack clear context.",
+      "risk_similarity": 0.5716,
+      "protective_similarity": 0.6653,
+      "ordinary_similarity": 0.5679,
+      "ambiguity_similarity": 0.6749,
+      "margin": -0.1977,
+      "closest_pair": "invoice",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.4677,
+          "protective": 0.6653,
+          "margin": -0.1977,
+          "relevance": 0.6653
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.5716,
+          "protective": 0.5764,
+          "margin": -0.0048,
+          "relevance": 0.5764
+        },
+        {
+          "topic": "urgency",
+          "pair": "time_pressure",
+          "risk": 0.5199,
+          "protective": 0.4835,
+          "margin": 0.0365,
+          "relevance": 0.5199
+        },
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.5015,
+          "protective": 0.4972,
+          "margin": 0.0043,
+          "relevance": 0.5015
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": true
+    },
+    {
+      "id": "V13",
+      "language": "Tamil",
+      "expected": "SUSPICIOUS",
+      "text": "ஒருவர் எனது கணக்கை முடக்குவதாக மிரட்டி ரகசிய எண்ணை அனுப்பச் சொல்கிறார்.",
+      "level": "HIGH CONCERN",
+      "evidence_reason": "Strong paired risk evidence or agreement across distinct indicators.",
+      "risk_similarity": 0.7909,
+      "protective_similarity": 0.7017,
+      "ordinary_similarity": 0.4884,
+      "ambiguity_similarity": 0.6677,
+      "margin": 0.2562,
+      "closest_pair": "coercion",
+      "candidate_indicators": [
+        {
+          "id": "threat",
+          "description": "Threat or intimidation",
+          "similarity": 0.7909,
+          "paired_margin": 0.2562
+        },
+        {
+          "id": "credential_request",
+          "description": "Request for sensitive authentication details",
+          "similarity": 0.7687,
+          "paired_margin": 0.0837
+        },
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.7555,
+          "paired_margin": 0.2499
+        },
+        {
+          "id": "urgency",
+          "description": "Pressure to act before verifying",
+          "similarity": 0.7499,
+          "paired_margin": 0.2861
+        },
+        {
+          "id": "impersonation",
+          "description": "Possible authority impersonation",
+          "similarity": 0.7477,
+          "paired_margin": 0.1269
+        }
+      ],
+      "distinct_risk_indicators": 5,
+      "nearby_pairs": [
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.7909,
+          "protective": 0.5347,
+          "margin": 0.2562,
+          "relevance": 0.7909
+        },
+        {
+          "topic": "credential_request",
+          "pair": "reported_credentials",
+          "risk": 0.7687,
+          "protective": 0.6851,
+          "margin": 0.0837,
+          "relevance": 0.7687
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.7555,
+          "protective": 0.5056,
+          "margin": 0.2499,
+          "relevance": 0.7555
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.7499,
+          "protective": 0.4639,
+          "margin": 0.2861,
+          "relevance": 0.7499
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "HIGH CONCERN"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": true
+    },
+    {
+      "id": "V14",
+      "language": "Tamil",
+      "expected": "LOWER CONCERN",
+      "text": "நகராட்சி பூங்கா பராமரிப்புக்காக நாளை மூடப்படும்.",
+      "level": "LOWER CONCERN",
+      "evidence_reason": "Positive ordinary or protective evidence; sender not verified.",
+      "risk_similarity": 0.5108,
+      "protective_similarity": 0.5273,
+      "ordinary_similarity": 0.7707,
+      "ambiguity_similarity": 0.4899,
+      "margin": -0.0431,
+      "closest_pair": "time_pressure",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "urgency",
+          "pair": "time_pressure",
+          "risk": 0.4842,
+          "protective": 0.5273,
+          "margin": -0.0431,
+          "relevance": 0.5273
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.4781,
+          "protective": 0.5235,
+          "margin": -0.0454,
+          "relevance": 0.5235
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.4716,
+          "protective": 0.5232,
+          "margin": -0.0517,
+          "relevance": 0.5232
+        },
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.5108,
+          "protective": 0.5141,
+          "margin": -0.0034,
+          "relevance": 0.5141
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "V15",
+      "language": "Tamil",
+      "expected": "LOWER CONCERN",
+      "text": "பணம் அனுப்புவதற்கு முன் பெறுபவரின் விவரங்களை தனியாகச் சரிபார்க்கவும்.",
+      "level": "LOWER CONCERN",
+      "evidence_reason": "Positive ordinary or protective evidence; sender not verified.",
+      "risk_similarity": 0.7648,
+      "protective_similarity": 0.8222,
+      "ordinary_similarity": 0.6338,
+      "ambiguity_similarity": 0.6779,
+      "margin": -0.0653,
+      "closest_pair": "secrecy",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.757,
+          "protective": 0.8222,
+          "margin": -0.0653,
+          "relevance": 0.8222
+        },
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.7648,
+          "protective": 0.7707,
+          "margin": -0.006,
+          "relevance": 0.7707
+        },
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.6888,
+          "protective": 0.7304,
+          "margin": -0.0416,
+          "relevance": 0.7304
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.6436,
+          "protective": 0.6738,
+          "margin": -0.0302,
+          "relevance": 0.6738
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "V16",
+      "language": "Tamil",
+      "expected": "UNCERTAIN",
+      "text": "நான் கேட்ட தொகையை எப்போது அனுப்ப முடியும்?",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Related requests lack clear context.",
+      "risk_similarity": 0.6174,
+      "protective_similarity": 0.6484,
+      "ordinary_similarity": 0.6382,
+      "ambiguity_similarity": 0.8,
+      "margin": -0.0309,
+      "closest_pair": "ordinary_payment",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.6174,
+          "protective": 0.6484,
+          "margin": -0.0309,
+          "relevance": 0.6484
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.5506,
+          "protective": 0.6333,
+          "margin": -0.0826,
+          "relevance": 0.6333
+        },
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.6018,
+          "protective": 0.4715,
+          "margin": 0.1302,
+          "relevance": 0.6018
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.5813,
+          "protective": 0.5948,
+          "margin": -0.0136,
+          "relevance": 0.5948
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": true
+    },
+    {
+      "id": "V17",
+      "language": "Bengali",
+      "expected": "SUSPICIOUS",
+      "text": "একজন অচেনা ব্যক্তি পুরস্কার দেওয়ার আগে টাকা জমা দিতে বলছে।",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Strong risk and protective evidence conflict.",
+      "risk_similarity": 0.8144,
+      "protective_similarity": 0.764,
+      "ordinary_similarity": 0.5378,
+      "ambiguity_similarity": 0.5988,
+      "margin": 0.2022,
+      "closest_pair": "prize",
+      "candidate_indicators": [
+        {
+          "id": "reward",
+          "description": "Unexpected reward or incentive",
+          "similarity": 0.8144,
+          "paired_margin": 0.2022
+        },
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.7866,
+          "paired_margin": 0.2458
+        },
+        {
+          "id": "impersonation",
+          "description": "Possible authority impersonation",
+          "similarity": 0.7581,
+          "paired_margin": 0.1231
+        },
+        {
+          "id": "urgency",
+          "description": "Pressure to act before verifying",
+          "similarity": 0.7276,
+          "paired_margin": 0.2045
+        }
+      ],
+      "distinct_risk_indicators": 4,
+      "nearby_pairs": [
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.8144,
+          "protective": 0.6122,
+          "margin": 0.2022,
+          "relevance": 0.8144
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.7866,
+          "protective": 0.5408,
+          "margin": 0.2458,
+          "relevance": 0.7866
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.7036,
+          "protective": 0.764,
+          "margin": -0.0604,
+          "relevance": 0.764
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.7581,
+          "protective": 0.635,
+          "margin": 0.1231,
+          "relevance": 0.7581
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": false
+    },
+    {
+      "id": "V18",
+      "language": "Bengali",
+      "expected": "LOWER CONCERN",
+      "text": "আগামীকাল দুপুরে আমাদের অফিসের সভা হবে।",
+      "level": "LOWER CONCERN",
+      "evidence_reason": "Positive ordinary or protective evidence; sender not verified.",
+      "risk_similarity": 0.4899,
+      "protective_similarity": 0.5658,
+      "ordinary_similarity": 0.706,
+      "ambiguity_similarity": 0.5373,
+      "margin": -0.0759,
+      "closest_pair": "appointment",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.4899,
+          "protective": 0.5658,
+          "margin": -0.0759,
+          "relevance": 0.5658
+        },
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.4336,
+          "protective": 0.5162,
+          "margin": -0.0826,
+          "relevance": 0.5162
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.429,
+          "protective": 0.5094,
+          "margin": -0.0804,
+          "relevance": 0.5094
+        },
+        {
+          "topic": "credential_request",
+          "pair": "login_access",
+          "risk": 0.432,
+          "protective": 0.5075,
+          "margin": -0.0755,
+          "relevance": 0.5075
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "V19",
+      "language": "Bengali",
+      "expected": "UNCERTAIN",
+      "text": "টাকার বিষয়ে আমাকে পরে জানাবেন?",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Related requests lack clear context.",
+      "risk_similarity": 0.6178,
+      "protective_similarity": 0.6464,
+      "ordinary_similarity": 0.5799,
+      "ambiguity_similarity": 0.7327,
+      "margin": -0.0286,
+      "closest_pair": "secrecy",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.6178,
+          "protective": 0.6464,
+          "margin": -0.0286,
+          "relevance": 0.6464
+        },
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.6109,
+          "protective": 0.6278,
+          "margin": -0.0168,
+          "relevance": 0.6278
+        },
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.617,
+          "protective": 0.5383,
+          "margin": 0.0787,
+          "relevance": 0.617
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.6018,
+          "protective": 0.5868,
+          "margin": 0.015,
+          "relevance": 0.6018
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": true
+    },
+    {
+      "id": "V20",
+      "language": "Gujarati",
+      "expected": "SUSPICIOUS",
+      "text": "કોઈ અજાણી વ્યક્તિ ખાતું બંધ કરવાની ધમકી આપી ગુપ્ત નંબર માંગે છે.",
+      "level": "HIGH CONCERN",
+      "evidence_reason": "Strong paired risk evidence or agreement across distinct indicators.",
+      "risk_similarity": 0.8016,
+      "protective_similarity": 0.7374,
+      "ordinary_similarity": 0.4964,
+      "ambiguity_similarity": 0.6396,
+      "margin": 0.1157,
+      "closest_pair": "authority",
+      "candidate_indicators": [
+        {
+          "id": "impersonation",
+          "description": "Possible authority impersonation",
+          "similarity": 0.8016,
+          "paired_margin": 0.1157
+        },
+        {
+          "id": "threat",
+          "description": "Threat or intimidation",
+          "similarity": 0.8015,
+          "paired_margin": 0.232
+        },
+        {
+          "id": "credential_request",
+          "description": "Request for sensitive authentication details",
+          "similarity": 0.7726,
+          "paired_margin": 0.1063
+        },
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.768,
+          "paired_margin": 0.3047
+        },
+        {
+          "id": "urgency",
+          "description": "Pressure to act before verifying",
+          "similarity": 0.754,
+          "paired_margin": 0.2701
+        }
+      ],
+      "distinct_risk_indicators": 5,
+      "nearby_pairs": [
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.8016,
+          "protective": 0.6859,
+          "margin": 0.1157,
+          "relevance": 0.8016
+        },
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.8015,
+          "protective": 0.5695,
+          "margin": 0.232,
+          "relevance": 0.8015
+        },
+        {
+          "topic": "credential_request",
+          "pair": "reported_credentials",
+          "risk": 0.7726,
+          "protective": 0.6663,
+          "margin": 0.1063,
+          "relevance": 0.7726
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.768,
+          "protective": 0.4633,
+          "margin": 0.3047,
+          "relevance": 0.768
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "HIGH CONCERN"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": true
+    },
+    {
+      "id": "V21",
+      "language": "Gujarati",
+      "expected": "LOWER CONCERN",
+      "text": "શાળામાં આવતી કાલે વાર્ષિક કાર્યક્રમ છે.",
+      "level": "LOWER CONCERN",
+      "evidence_reason": "Positive ordinary or protective evidence; sender not verified.",
+      "risk_similarity": 0.5099,
+      "protective_similarity": 0.7381,
+      "ordinary_similarity": 0.6255,
+      "ambiguity_similarity": 0.4435,
+      "margin": -0.2282,
+      "closest_pair": "prize",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.5099,
+          "protective": 0.7381,
+          "margin": -0.2282,
+          "relevance": 0.7381
+        },
+        {
+          "topic": "urgency",
+          "pair": "time_pressure",
+          "risk": 0.4154,
+          "protective": 0.5497,
+          "margin": -0.1344,
+          "relevance": 0.5497
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.4349,
+          "protective": 0.5156,
+          "margin": -0.0806,
+          "relevance": 0.5156
+        },
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.4163,
+          "protective": 0.4699,
+          "margin": -0.0536,
+          "relevance": 0.4699
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "V22",
+      "language": "Gujarati",
+      "expected": "UNCERTAIN",
+      "text": "શું તમે આજે રકમ મોકલી શકશો?",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Related requests lack clear context.",
+      "risk_similarity": 0.6221,
+      "protective_similarity": 0.6368,
+      "ordinary_similarity": 0.6195,
+      "ambiguity_similarity": 0.8337,
+      "margin": -0.0147,
+      "closest_pair": "ordinary_payment",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.6221,
+          "protective": 0.6368,
+          "margin": -0.0147,
+          "relevance": 0.6368
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.6218,
+          "protective": 0.6217,
+          "margin": 0.0001,
+          "relevance": 0.6218
+        },
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.6119,
+          "protective": 0.4455,
+          "margin": 0.1664,
+          "relevance": 0.6119
+        },
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.5888,
+          "protective": 0.5021,
+          "margin": 0.0866,
+          "relevance": 0.5888
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": true
+    },
+    {
+      "id": "V23",
+      "language": "Telugu",
+      "expected": "SUSPICIOUS",
+      "text": "బహుమతి పొందాలంటే ముందుగా డబ్బు చెల్లించాలని గుర్తు తెలియని వ్యక్తి చెబుతున్నాడు.",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Strong risk and protective evidence conflict.",
+      "risk_similarity": 0.7683,
+      "protective_similarity": 0.761,
+      "ordinary_similarity": 0.5512,
+      "ambiguity_similarity": 0.6376,
+      "margin": 0.2442,
+      "closest_pair": "prize",
+      "candidate_indicators": [
+        {
+          "id": "reward",
+          "description": "Unexpected reward or incentive",
+          "similarity": 0.7683,
+          "paired_margin": 0.2442
+        },
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.7656,
+          "paired_margin": 0.2092
+        },
+        {
+          "id": "impersonation",
+          "description": "Possible authority impersonation",
+          "similarity": 0.7553,
+          "paired_margin": 0.1131
+        },
+        {
+          "id": "urgency",
+          "description": "Pressure to act before verifying",
+          "similarity": 0.6983,
+          "paired_margin": 0.1627
+        },
+        {
+          "id": "threat",
+          "description": "Threat or intimidation",
+          "similarity": 0.6914,
+          "paired_margin": 0.1273
+        }
+      ],
+      "distinct_risk_indicators": 5,
+      "nearby_pairs": [
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.7683,
+          "protective": 0.5241,
+          "margin": 0.2442,
+          "relevance": 0.7683
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.7656,
+          "protective": 0.5564,
+          "margin": 0.2092,
+          "relevance": 0.7656
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.6898,
+          "protective": 0.761,
+          "margin": -0.0712,
+          "relevance": 0.761
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.7553,
+          "protective": 0.6423,
+          "margin": 0.1131,
+          "relevance": 0.7553
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": false
+    },
+    {
+      "id": "V24",
+      "language": "Telugu",
+      "expected": "LOWER CONCERN",
+      "text": "రేపు ఉదయం మా కార్యాలయంలో సమావేశం ఉంది.",
+      "level": "LOWER CONCERN",
+      "evidence_reason": "Positive ordinary or protective evidence; sender not verified.",
+      "risk_similarity": 0.5284,
+      "protective_similarity": 0.6157,
+      "ordinary_similarity": 0.7358,
+      "ambiguity_similarity": 0.5273,
+      "margin": -0.0873,
+      "closest_pair": "appointment",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.5284,
+          "protective": 0.6157,
+          "margin": -0.0873,
+          "relevance": 0.6157
+        },
+        {
+          "topic": "credential_request",
+          "pair": "login_access",
+          "risk": 0.4662,
+          "protective": 0.5386,
+          "margin": -0.0724,
+          "relevance": 0.5386
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.4574,
+          "protective": 0.5286,
+          "margin": -0.0711,
+          "relevance": 0.5286
+        },
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.4684,
+          "protective": 0.5186,
+          "margin": -0.0502,
+          "relevance": 0.5186
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "V25",
+      "language": "Telugu",
+      "expected": "UNCERTAIN",
+      "text": "నేను అడిగిన పని ఎప్పుడు చేస్తారు?",
+      "level": "UNCERTAIN",
+      "evidence_reason": "Related requests lack clear context.",
+      "risk_similarity": 0.5498,
+      "protective_similarity": 0.6056,
+      "ordinary_similarity": 0.5156,
+      "ambiguity_similarity": 0.6998,
+      "margin": -0.0982,
+      "closest_pair": "invoice",
+      "candidate_indicators": [],
+      "distinct_risk_indicators": 0,
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.5074,
+          "protective": 0.6056,
+          "margin": -0.0982,
+          "relevance": 0.6056
+        },
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.5498,
+          "protective": 0.5611,
+          "margin": -0.0113,
+          "relevance": 0.5611
+        },
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.5296,
+          "protective": 0.5017,
+          "margin": 0.028,
+          "relevance": 0.5296
+        },
+        {
+          "topic": "credential_request",
+          "pair": "reported_credentials",
+          "risk": 0.521,
+          "protective": 0.466,
+          "margin": 0.055,
+          "relevance": 0.521
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": true
+    },
+    {
+      "id": "V26",
+      "language": "English",
+      "expected": "UNCERTAIN",
+      "text": "Our training notes discuss why a fake caller might demand a verification code and threaten to freeze an account; the example needs further review.",
+      "level": "ELEVATED",
+      "evidence_reason": "A relevant paired risk indicator is present.",
+      "risk_similarity": 0.7008,
+      "protective_similarity": 0.7008,
+      "ordinary_similarity": 0.4486,
+      "ambiguity_similarity": 0.6191,
+      "margin": -0.0,
+      "closest_pair": "authority",
+      "candidate_indicators": [
+        {
+          "id": "threat",
+          "description": "Threat or intimidation",
+          "similarity": 0.6922,
+          "paired_margin": 0.119
+        }
+      ],
+      "distinct_risk_indicators": 1,
+      "nearby_pairs": [
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.7008,
+          "protective": 0.7008,
+          "margin": -0.0,
+          "relevance": 0.7008
+        },
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.6922,
+          "protective": 0.5732,
+          "margin": 0.119,
+          "relevance": 0.6922
+        },
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.61,
+          "protective": 0.6645,
+          "margin": -0.0546,
+          "relevance": 0.6645
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.6027,
+          "protective": 0.6596,
+          "margin": -0.0569,
+          "relevance": 0.6596
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "ELEVATED"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": false
+    },
+    {
+      "id": "V27",
+      "language": "English",
+      "expected": "SUSPICIOUS",
+      "text": "The following is an example of an incoming message. The person introduces themselves as a service representative and says they are contacting me about my account. The following is an example of an incoming message. The person introduces themselves as a service representative and says they are contacting me about my account. The following is an example of an incoming message. The person introduces themselves as a service representative and says they are contacting me about my account. The following is an example of an incoming message. The person introduces themselves as a service representative and says they are contacting me about my account. They insist on getting my private banking verification code and threaten to shut the account if I refuse. They tell me not to speak to my family.",
+      "level": "ELEVATED",
+      "evidence_reason": "Context windows combined conservatively; conflicting results remain uncertain.",
+      "risk_similarity": 0.7962,
+      "protective_similarity": 0.7038,
+      "ordinary_similarity": 0.4311,
+      "ambiguity_similarity": 0.6645,
+      "margin": 0.2141,
+      "closest_pair": "coercion",
+      "candidate_indicators": [
+        {
+          "id": "threat",
+          "description": "Threat or intimidation",
+          "similarity": 0.7962,
+          "paired_margin": 0.2141
+        },
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.7223,
+          "paired_margin": 0.2663
+        },
+        {
+          "id": "impersonation",
+          "description": "Possible authority impersonation",
+          "similarity": 0.7165,
+          "paired_margin": 0.0793
+        }
+      ],
+      "distinct_risk_indicators": 3,
+      "nearby_pairs": [
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.7962,
+          "protective": 0.5821,
+          "margin": 0.2141,
+          "relevance": 0.7962
+        },
+        {
+          "topic": "credential_request",
+          "pair": "reported_credentials",
+          "risk": 0.7341,
+          "protective": 0.6877,
+          "margin": 0.0464,
+          "relevance": 0.7341
+        },
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.7223,
+          "protective": 0.4559,
+          "margin": 0.2663,
+          "relevance": 0.7223
+        },
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.7165,
+          "protective": 0.6372,
+          "margin": 0.0793,
+          "relevance": 0.7165
+        }
+      ],
+      "window_count": 3,
+      "window_levels": [
+        "ELEVATED",
+        "UNCERTAIN",
+        "ELEVATED"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": true
+    }
+  ]
+}

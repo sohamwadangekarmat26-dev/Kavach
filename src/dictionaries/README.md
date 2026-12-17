@@ -1,0 +1,4 @@
+# Dictionary data
+core.json: editable JSON array of concept records: id, anchor (English sense), terms by source language, definitions by target language, alternatives by same language. Existing 8 glossary concepts carry 23 draft definitions; 32 added lexical concepts cover English, Hindi, Marathi and Tamil (drafts, not native-reviewed). Not a comprehensive dictionary.
+common_words.json: small author-curated common-word preference list, not measured usage frequencies. Optional frequency.json can be added as {"English":{"word":12345,...}} with documented corpus/source; higher positive counts are preferred. Add other *.lexicon.json files in the same schema to extend without editing Python, using unique IDs and local attribution.
+An optional NLTK WordNet corpus provides English dictionary senses and synonyms. It is downloaded separately, not bundled. Optional online lookup is explicitly chosen per English word; see app and main README.

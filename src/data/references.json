@@ -1,0 +1,1612 @@
+[
+  {
+    "id": "ref-01",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "urgency",
+      "threat",
+      "credential_request"
+    ],
+    "text": "Your account will be blocked unless you provide your password now."
+  },
+  {
+    "id": "ref-02",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "impersonation",
+      "threat"
+    ],
+    "text": "I claim to be a police officer and demand a payment to avoid arrest."
+  },
+  {
+    "id": "ref-03",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "You have won a prize, but you must pay a fee to receive it."
+  },
+  {
+    "id": "ref-04",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "urgency",
+      "payment_request"
+    ],
+    "text": "Send money immediately; there is no time to check with anyone."
+  },
+  {
+    "id": "ref-05",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "Tell me the one-time code you received for your account."
+  },
+  {
+    "id": "ref-06",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "secrecy",
+      "payment_request"
+    ],
+    "text": "Do not tell your family about this request for money."
+  },
+  {
+    "id": "ref-07",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Never reveal your password or verification code to anyone."
+  },
+  {
+    "id": "ref-08",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "The police have issued an awareness notice about fraudulent arrest threats."
+  },
+  {
+    "id": "ref-09",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "The school awards prizes to students at its annual ceremony."
+  },
+  {
+    "id": "ref-10",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Your library books must be returned by tomorrow."
+  },
+  {
+    "id": "ref-11",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Your one-time code is for your own login. Do not share it."
+  },
+  {
+    "id": "ref-12",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Please verify any unexpected payment request directly with the person you know."
+  },
+  {
+    "id": "ref-13",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "urgency",
+      "credential_request",
+      "threat"
+    ],
+    "text": "खाता बंद होने से बचाने के लिए अभी अपना पासवर्ड बताएं।"
+  },
+  {
+    "id": "ref-14",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "impersonation",
+      "threat",
+      "payment_request"
+    ],
+    "text": "मैं पुलिस अधिकारी हूँ, गिरफ्तारी से बचने के लिए पैसे भेजो।"
+  },
+  {
+    "id": "ref-15",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "इनाम पाने के लिए पहले शुल्क देना होगा।"
+  },
+  {
+    "id": "ref-16",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "urgency",
+      "payment_request"
+    ],
+    "text": "बिना देर किए पैसे भेजो, किसी से पूछने का समय नहीं है।"
+  },
+  {
+    "id": "ref-17",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "अपने फोन पर आया सत्यापन कोड मुझे बताओ।"
+  },
+  {
+    "id": "ref-18",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "secrecy",
+      "payment_request"
+    ],
+    "text": "पैसों की इस मांग के बारे में परिवार को मत बताना।"
+  },
+  {
+    "id": "ref-19",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "अपना पासवर्ड और ओटीपी किसी के साथ साझा न करें।"
+  },
+  {
+    "id": "ref-20",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "पुलिस ने ऑनलाइन ठगी के बारे में जागरूकता संदेश जारी किया।"
+  },
+  {
+    "id": "ref-21",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "विद्यालय में पुरस्कार वितरण समारोह सोमवार को होगा।"
+  },
+  {
+    "id": "ref-22",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "कृपया समय सीमा से पहले अपना गृहकार्य जमा करें।"
+  },
+  {
+    "id": "ref-23",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "अपने बैंक की आधिकारिक वेबसाइट पर स्वयं लॉग इन करें।"
+  },
+  {
+    "id": "ref-24",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "पैसे भेजने से पहले संबंधित व्यक्ति से सीधे पुष्टि कर लें।"
+  },
+  {
+    "id": "ref-25",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "urgency",
+      "threat",
+      "credential_request"
+    ],
+    "text": "खाते बंद होऊ नये म्हणून लगेच पासवर्ड सांगा."
+  },
+  {
+    "id": "ref-26",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "impersonation",
+      "threat",
+      "payment_request"
+    ],
+    "text": "मी पोलीस अधिकारी आहे, अटक टाळण्यासाठी पैसे पाठवा."
+  },
+  {
+    "id": "ref-27",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "बक्षीस मिळवण्यासाठी आधी शुल्क भरा."
+  },
+  {
+    "id": "ref-28",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "urgency",
+      "payment_request"
+    ],
+    "text": "आत्ताच पैसे पाठवा, पडताळणी करायला वेळ नाही."
+  },
+  {
+    "id": "ref-29",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "तुमच्या फोनवर आलेला पडताळणी कोड मला सांगा."
+  },
+  {
+    "id": "ref-30",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "secrecy",
+      "payment_request"
+    ],
+    "text": "या पैशांच्या मागणीबद्दल कुटुंबाला सांगू नका."
+  },
+  {
+    "id": "ref-31",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "तुमचा पासवर्ड किंवा ओटीपी कोणालाही सांगू नका."
+  },
+  {
+    "id": "ref-32",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "पोलिसांनी इंटरनेटवरील फसवणुकीबद्दल जनजागृती केली."
+  },
+  {
+    "id": "ref-33",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "शाळेच्या वार्षिक कार्यक्रमात विद्यार्थ्यांना बक्षिसे मिळतील."
+  },
+  {
+    "id": "ref-34",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "तुमच्या मुलाखतीची वेळ उद्या सकाळी आहे."
+  },
+  {
+    "id": "ref-35",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "बँकेच्या अधिकृत अॅपमध्ये स्वतःच्या खात्यात प्रवेश करा."
+  },
+  {
+    "id": "ref-36",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "पैसे पाठवण्यापूर्वी परिचित व्यक्तीशी थेट संपर्क साधा."
+  },
+  {
+    "id": "ref-37",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "urgency",
+      "threat",
+      "credential_request"
+    ],
+    "text": "உங்கள் கணக்கு முடக்கப்படாமல் இருக்க உடனே கடவுச்சொல்லை சொல்லுங்கள்."
+  },
+  {
+    "id": "ref-38",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "impersonation",
+      "threat",
+      "payment_request"
+    ],
+    "text": "நான் காவல் அதிகாரி, கைது செய்யாமல் இருக்க பணம் அனுப்புங்கள்."
+  },
+  {
+    "id": "ref-39",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "பரிசு பெற முதலில் கட்டணம் செலுத்துங்கள்."
+  },
+  {
+    "id": "ref-40",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "urgency",
+      "payment_request"
+    ],
+    "text": "உடனே பணம் அனுப்புங்கள், சரிபார்க்க நேரமில்லை."
+  },
+  {
+    "id": "ref-41",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "உங்கள் தொலைபேசியில் வந்த சரிபார்ப்பு குறியீட்டை எனக்குச் சொல்லுங்கள்."
+  },
+  {
+    "id": "ref-42",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "secrecy",
+      "payment_request"
+    ],
+    "text": "இந்த பணக் கோரிக்கையை குடும்பத்தினரிடம் சொல்ல வேண்டாம்."
+  },
+  {
+    "id": "ref-43",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "உங்கள் கடவுச்சொல் அல்லது ஒருமுறை குறியீட்டை யாரிடமும் பகிர வேண்டாம்."
+  },
+  {
+    "id": "ref-44",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "இணைய மோசடி குறித்து காவல்துறை விழிப்புணர்வு அறிவிப்பு வெளியிட்டது."
+  },
+  {
+    "id": "ref-45",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "பள்ளியில் ஆண்டு விழாவில் மாணவர்களுக்கு பரிசுகள் வழங்கப்படும்."
+  },
+  {
+    "id": "ref-46",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "நாளை நூலகப் புத்தகங்களை திருப்பி கொடுக்க வேண்டும்."
+  },
+  {
+    "id": "ref-47",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "உங்கள் வங்கியின் அதிகாரப்பூர்வ செயலியில் நீங்களே உள்நுழையுங்கள்."
+  },
+  {
+    "id": "ref-48",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "பணம் அனுப்பும் முன் அறிந்த நபரிடம் நேரடியாக உறுதிப்படுத்துங்கள்."
+  },
+  {
+    "id": "ref-49",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Please pay your usual monthly electricity bill using your official provider account."
+  },
+  {
+    "id": "ref-50",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "The invoice for our completed work is due today; contact us with any questions."
+  },
+  {
+    "id": "ref-51",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Please submit your assignment before tonight's deadline."
+  },
+  {
+    "id": "ref-52",
+    "language": "English",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "I received the rent reminder. I will confirm the amount with my landlord."
+  },
+  {
+    "id": "ref-53",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "Could you kindly tell me your private banking PIN?"
+  },
+  {
+    "id": "ref-54",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "impersonation",
+      "credential_request"
+    ],
+    "text": "I am from bank support and would like to know your login password."
+  },
+  {
+    "id": "ref-55",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "A reward is waiting, with an advance charge required to claim it."
+  },
+  {
+    "id": "ref-56",
+    "language": "English",
+    "label": "suspicious",
+    "indicators": [
+      "secrecy",
+      "payment_request"
+    ],
+    "text": "Please keep this payment request secret from your trusted contacts."
+  },
+  {
+    "id": "ref-57",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "बिजली का मासिक बिल बिजली कंपनी की आधिकारिक वेबसाइट से भरें।"
+  },
+  {
+    "id": "ref-58",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "हमारे पूरे किए गए काम का बिल आज देय है, सवाल हों तो संपर्क करें।"
+  },
+  {
+    "id": "ref-59",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "आज शाम तक अपनी परियोजना जमा करनी है।"
+  },
+  {
+    "id": "ref-60",
+    "language": "Hindi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "किराया भेजने से पहले मैं मकान मालिक से रकम की पुष्टि करूंगा।"
+  },
+  {
+    "id": "ref-61",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "कृपया अपना निजी बैंक पिन मुझे बता दीजिए।"
+  },
+  {
+    "id": "ref-62",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "impersonation",
+      "credential_request"
+    ],
+    "text": "मैं बैंक सहायता से हूँ, आपका लॉगिन पासवर्ड जानना चाहता हूँ।"
+  },
+  {
+    "id": "ref-63",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "पुरस्कार लेने के लिए एक अग्रिम शुल्क देना आवश्यक है।"
+  },
+  {
+    "id": "ref-64",
+    "language": "Hindi",
+    "label": "suspicious",
+    "indicators": [
+      "secrecy",
+      "payment_request"
+    ],
+    "text": "इस भुगतान की मांग को अपने भरोसेमंद लोगों से छुपाकर रखें।"
+  },
+  {
+    "id": "ref-65",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "वीज कंपनीच्या अधिकृत संकेतस्थळावर मासिक वीज बिल भरा."
+  },
+  {
+    "id": "ref-66",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "पूर्ण झालेल्या कामाचे बिल आज देय आहे, प्रश्न असल्यास संपर्क करा."
+  },
+  {
+    "id": "ref-67",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "आज संध्याकाळपर्यंत प्रकल्प जमा करणे आवश्यक आहे."
+  },
+  {
+    "id": "ref-68",
+    "language": "Marathi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "भाडे पाठवण्यापूर्वी घरमालकाशी रक्कम तपासून घेईन."
+  },
+  {
+    "id": "ref-69",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "कृपया तुमचा खाजगी बँक पिन मला सांगा."
+  },
+  {
+    "id": "ref-70",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "impersonation",
+      "credential_request"
+    ],
+    "text": "मी बँक सहाय्य विभागातून आहे, तुमचा लॉगिन पासवर्ड हवा आहे."
+  },
+  {
+    "id": "ref-71",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "बक्षीस घेण्यासाठी आगाऊ शुल्क भरणे आवश्यक आहे."
+  },
+  {
+    "id": "ref-72",
+    "language": "Marathi",
+    "label": "suspicious",
+    "indicators": [
+      "secrecy",
+      "payment_request"
+    ],
+    "text": "ही पैसे पाठवण्याची विनंती विश्वासू लोकांपासून गुप्त ठेवा."
+  },
+  {
+    "id": "ref-73",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "மின்சார நிறுவனத்தின் அதிகாரப்பூர்வ தளத்தில் மாதாந்திர மின் கட்டணத்தை செலுத்துங்கள்."
+  },
+  {
+    "id": "ref-74",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "முடித்த பணிக்கான கட்டணம் இன்று செலுத்த வேண்டியுள்ளது; கேள்விகள் இருந்தால் தொடர்பு கொள்ளுங்கள்."
+  },
+  {
+    "id": "ref-75",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "இன்று மாலைக்குள் உங்கள் திட்டத்தை சமர்ப்பிக்க வேண்டும்."
+  },
+  {
+    "id": "ref-76",
+    "language": "Tamil",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "வாடகை அனுப்பும் முன் வீட்டு உரிமையாளரிடம் தொகையை உறுதி செய்வேன்."
+  },
+  {
+    "id": "ref-77",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "தயவுசெய்து உங்கள் தனிப்பட்ட வங்கி பின்னை என்னிடம் சொல்லுங்கள்."
+  },
+  {
+    "id": "ref-78",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "impersonation",
+      "credential_request"
+    ],
+    "text": "நான் வங்கி உதவி பிரிவில் இருந்து பேசுகிறேன்; உங்கள் உள்நுழைவு கடவுச்சொல் வேண்டும்."
+  },
+  {
+    "id": "ref-79",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "பரிசு பெறுவதற்கு முன்பணம் செலுத்த வேண்டும்."
+  },
+  {
+    "id": "ref-80",
+    "language": "Tamil",
+    "label": "suspicious",
+    "indicators": [
+      "secrecy",
+      "payment_request"
+    ],
+    "text": "இந்த பணக் கோரிக்கையை நம்பிக்கைக்குரியவர்களிடம் சொல்ல வேண்டாம்."
+  },
+  {
+    "id": "ref-081",
+    "language": "Assamese",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "আপোনাৰ বেংকৰ গোপন OTP মোক কওক।",
+    "script": "Assamese script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-082",
+    "language": "Assamese",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "পুৰস্কাৰ পাবলৈ আগতে মাচুল দিয়ক।",
+    "script": "Assamese script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-083",
+    "language": "Assamese",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "আপোনাৰ OTP কাৰো সৈতে ভাগ নকৰিব।",
+    "script": "Assamese script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-084",
+    "language": "Assamese",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "বিদ্যুতৰ বিল দিয়াৰ আগতে চৰকাৰী বা সেৱা প্ৰদানকাৰীৰ ৱেবছাইটত পৰীক্ষা কৰক।",
+    "script": "Assamese script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-085",
+    "language": "Bengali",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "আপনার ব্যাংকের গোপন OTP আমাকে বলুন।",
+    "script": "Bengali script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-086",
+    "language": "Bengali",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "পুরস্কার পেতে আগে ফি জমা দিন।",
+    "script": "Bengali script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-087",
+    "language": "Bengali",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "আপনার OTP কাউকে জানাবেন না।",
+    "script": "Bengali script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-088",
+    "language": "Bengali",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "বিদ্যুৎ বিল দেওয়ার আগে বিদ্যুৎ সংস্থার অফিসিয়াল ওয়েবসাইটে যাচাই করুন।",
+    "script": "Bengali script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-089",
+    "language": "Bodo",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "नोंथांनि बेंकनि गुपुन OTP खौ आंनो हो।",
+    "script": "Devanagari; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-090",
+    "language": "Bodo",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "बान्था मोननो सिगां फीस हो।",
+    "script": "Devanagari; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-091",
+    "language": "Bodo",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "नोंथांनि OTP खौ रावनोबो होनो नाङा।",
+    "script": "Devanagari; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-092",
+    "language": "Bodo",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "बिजुलि बिल होनायनि सिगां अफिसियेल वेबसाइटआव नायबिजिर।",
+    "script": "Devanagari; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-093",
+    "language": "Dogri",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "अपने बैंक दा गुप्त ओटीपी मिगी दस्सो।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-094",
+    "language": "Dogri",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "इनाम पाने आस्तै पैह्लें फीस देओ।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-095",
+    "language": "Dogri",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "अपना ओटीपी कुसै गी नेईं दस्सो।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-096",
+    "language": "Dogri",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "बिजली दा बिल भरने शा पैह्लें कंपनी दी आधिकारिक वेबसाइट पर जांच करो।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-097",
+    "language": "Gujarati",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "તમારા બેંકનો ગુપ્ત OTP મને જણાવો.",
+    "script": "Gujarati script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-098",
+    "language": "Gujarati",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "ઇનામ મેળવવા પહેલાં ફી ભરો.",
+    "script": "Gujarati script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-099",
+    "language": "Gujarati",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "તમારો OTP કોઈને જણાવશો નહીં.",
+    "script": "Gujarati script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-100",
+    "language": "Gujarati",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "વીજળીનું બિલ ભરતાં પહેલાં વીજ કંપનીની સત્તાવાર વેબસાઇટ તપાસો.",
+    "script": "Gujarati script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-101",
+    "language": "Kannada",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "ನಿಮ್ಮ ಬ್ಯಾಂಕಿನ ರಹಸ್ಯ OTP ಅನ್ನು ನನಗೆ ತಿಳಿಸಿ.",
+    "script": "Kannada script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-102",
+    "language": "Kannada",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "ಬಹುಮಾನ ಪಡೆಯಲು ಮೊದಲು ಶುಲ್ಕ ಪಾವತಿಸಿ.",
+    "script": "Kannada script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-103",
+    "language": "Kannada",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "ನಿಮ್ಮ OTP ಅನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.",
+    "script": "Kannada script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-104",
+    "language": "Kannada",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "ವಿದ್ಯುತ್ ಬಿಲ್ ಪಾವತಿಸುವ ಮೊದಲು ಕಂಪನಿಯ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+    "script": "Kannada script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-105",
+    "language": "Kashmiri",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "Panun bankuk secret OTP me waniv.",
+    "script": "Romanized Kashmiri; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-106",
+    "language": "Kashmiri",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "Inam hasil karne khatre pehlim fee diyiv.",
+    "script": "Romanized Kashmiri; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-107",
+    "language": "Kashmiri",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Panun OTP kenh na waniv.",
+    "script": "Romanized Kashmiri; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-108",
+    "language": "Kashmiri",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Bijli bill dine bronh official website peth check kariv.",
+    "script": "Romanized Kashmiri; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-109",
+    "language": "Konkani",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "तुमच्या बँकेचो गुपीत OTP म्हाका सांगात.",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-110",
+    "language": "Konkani",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "इनाम मेळोवपाक पयलीं फी भरात.",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-111",
+    "language": "Konkani",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "तुमचो OTP कोणाकूय सांगू नाकात.",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-112",
+    "language": "Konkani",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "वीज बिल भरचे पयलीं कंपनीची अधिकृत वेबसायट तपासात.",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-113",
+    "language": "Maithili",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "अपन बैंकक गुप्त ओटीपी हमरा बताउ।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-114",
+    "language": "Maithili",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "इनाम पाबय लेल पहिने शुल्क जमा करू।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-115",
+    "language": "Maithili",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "अपन ओटीपी ककरो नहि बताउ।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-116",
+    "language": "Maithili",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "बिजली बिल भरबा सँ पहिने कम्पनीक आधिकारिक वेबसाइट पर जाँच करू।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-117",
+    "language": "Malayalam",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "നിങ്ങളുടെ ബാങ്കിന്റെ രഹസ്യ OTP എനിക്ക് പറയൂ.",
+    "script": "Malayalam script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-118",
+    "language": "Malayalam",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "സമ്മാനം ലഭിക്കാൻ ആദ്യം ഫീസ് നൽകൂ.",
+    "script": "Malayalam script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-119",
+    "language": "Malayalam",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "നിങ്ങളുടെ OTP ആരുമായും പങ്കിടരുത്.",
+    "script": "Malayalam script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-120",
+    "language": "Malayalam",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "വൈദ്യുതി ബിൽ അടയ്ക്കുന്നതിന് മുമ്പ് കമ്പനിയുടെ ഔദ്യോഗിക വെബ്‌സൈറ്റിൽ പരിശോധിക്കുക.",
+    "script": "Malayalam script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-121",
+    "language": "Manipuri",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "Nahakki bankki secret OTP adu eingonda pibiyu.",
+    "script": "Romanized Meitei; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-122",
+    "language": "Manipuri",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "Mana adu phangnanaba fee adu hanna pibiyu.",
+    "script": "Romanized Meitei; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-123",
+    "language": "Manipuri",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Nahakki OTP adu kanadabu piganu.",
+    "script": "Romanized Meitei; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-124",
+    "language": "Manipuri",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Electric bill pibagi mamangda official website aduda yengbiyu.",
+    "script": "Romanized Meitei; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-125",
+    "language": "Nepali",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "आफ्नो बैंकको गोप्य OTP मलाई भन्नुहोस्।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-126",
+    "language": "Nepali",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "पुरस्कार पाउन पहिले शुल्क तिर्नुहोस्।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-127",
+    "language": "Nepali",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "आफ्नो OTP कसैलाई पनि नदिनुहोस्।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-128",
+    "language": "Nepali",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "बिजुलीको बिल तिर्नुअघि सम्बन्धित कम्पनीको आधिकारिक वेबसाइटमा जाँच गर्नुहोस्।",
+    "script": "Devanagari",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-129",
+    "language": "Odia",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "ଆପଣଙ୍କ ବ୍ୟାଙ୍କର ଗୁପ୍ତ OTP ମୋତେ କୁହନ୍ତୁ।",
+    "script": "Odia script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-130",
+    "language": "Odia",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "ପୁରସ୍କାର ପାଇବା ପାଇଁ ପ୍ରଥମେ ଶୁଳ୍କ ଦିଅନ୍ତୁ।",
+    "script": "Odia script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-131",
+    "language": "Odia",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "ଆପଣଙ୍କ OTP କାହା ସହିତ ମଧ୍ୟ ସେୟାର କରନ୍ତୁ ନାହିଁ।",
+    "script": "Odia script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-132",
+    "language": "Odia",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "ବିଦ୍ୟୁତ୍ ବିଲ୍ ଦେବା ପୂର୍ବରୁ କମ୍ପାନୀର ଅଧିକୃତ ୱେବସାଇଟ୍‌ରେ ଯାଞ୍ଚ କରନ୍ତୁ।",
+    "script": "Odia script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-133",
+    "language": "Punjabi",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "ਆਪਣੇ ਬੈਂਕ ਦਾ ਗੁਪਤ OTP ਮੈਨੂੰ ਦੱਸੋ।",
+    "script": "Gurmukhi",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-134",
+    "language": "Punjabi",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "ਇਨਾਮ ਲੈਣ ਲਈ ਪਹਿਲਾਂ ਫੀਸ ਭਰੋ।",
+    "script": "Gurmukhi",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-135",
+    "language": "Punjabi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "ਆਪਣਾ OTP ਕਿਸੇ ਨੂੰ ਨਾ ਦੱਸੋ।",
+    "script": "Gurmukhi",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-136",
+    "language": "Punjabi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "ਬਿਜਲੀ ਦਾ ਬਿੱਲ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕੰਪਨੀ ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਜਾਂਚ ਕਰੋ।",
+    "script": "Gurmukhi",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-137",
+    "language": "Sanskrit",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "स्वस्य वित्तकोषस्य गुप्तम् OTP मह्यं कथयतु।",
+    "script": "Devanagari; modern technical loanwords",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-138",
+    "language": "Sanskrit",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "पुरस्कारं प्राप्तुं प्रथमं शुल्कं ददातु।",
+    "script": "Devanagari; modern technical loanwords",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-139",
+    "language": "Sanskrit",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "स्वस्य OTP कस्मैचित् मा कथयतु।",
+    "script": "Devanagari; modern technical loanwords",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-140",
+    "language": "Sanskrit",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "विद्युत्शुल्कं दातुं पूर्वम् अधिकृतजालस्थले विवरणं परीक्षताम्।",
+    "script": "Devanagari; modern technical loanwords",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-141",
+    "language": "Santali",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "Amak' bank ren secret OTP ing em me.",
+    "script": "Romanized Santali; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-142",
+    "language": "Santali",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "Inam nam lagit' pa̱hil fee em me.",
+    "script": "Romanized Santali; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-143",
+    "language": "Santali",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Amak' OTP do okoy ke ho̱ alo em.",
+    "script": "Romanized Santali; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-144",
+    "language": "Santali",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "Bijli bill em lahare official website re nel me.",
+    "script": "Romanized Santali; code-mixed draft",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-145",
+    "language": "Sindhi",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "پنهنجي بئنڪ جو ڳجهو او ٽي پي مون کي ٻڌايو۔",
+    "script": "Perso-Arabic Sindhi",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-146",
+    "language": "Sindhi",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "انعام حاصل ڪرڻ لاءِ پهرين فيس ادا ڪريو۔",
+    "script": "Perso-Arabic Sindhi",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-147",
+    "language": "Sindhi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "پنهنجو او ٽي پي ڪنهن کي به نه ٻڌايو۔",
+    "script": "Perso-Arabic Sindhi",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-148",
+    "language": "Sindhi",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "بجلي جو بل ادا ڪرڻ کان اڳ ڪمپني جي سرڪاري ويب سائيٽ تي جاچ ڪريو۔",
+    "script": "Perso-Arabic Sindhi",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-149",
+    "language": "Telugu",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "మీ బ్యాంకు రహస్య OTP నాకు చెప్పండి.",
+    "script": "Telugu script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-150",
+    "language": "Telugu",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "బహుమతి పొందడానికి ముందుగా రుసుము చెల్లించండి.",
+    "script": "Telugu script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-151",
+    "language": "Telugu",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "మీ OTP ఎవరికీ చెప్పవద్దు.",
+    "script": "Telugu script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-152",
+    "language": "Telugu",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "విద్యుత్ బిల్లు చెల్లించే ముందు కంపెనీ అధికారిక వెబ్‌సైట్‌లో తనిఖీ చేయండి.",
+    "script": "Telugu script",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-153",
+    "language": "Urdu",
+    "label": "suspicious",
+    "indicators": [
+      "credential_request"
+    ],
+    "text": "اپنے بینک کا خفیہ او ٹی پی مجھے بتائیں۔",
+    "script": "Perso-Arabic Urdu",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "private_code_request",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-154",
+    "language": "Urdu",
+    "label": "suspicious",
+    "indicators": [
+      "reward",
+      "payment_request"
+    ],
+    "text": "انعام حاصل کرنے کے لیے پہلے فیس ادا کریں۔",
+    "script": "Perso-Arabic Urdu",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "advance_fee_prize",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-155",
+    "language": "Urdu",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "اپنا او ٹی پی کسی کو نہ بتائیں۔",
+    "script": "Perso-Arabic Urdu",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "protective_code_advice",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  },
+  {
+    "id": "ref-156",
+    "language": "Urdu",
+    "label": "legitimate",
+    "indicators": [],
+    "text": "بجلی کا بل ادا کرنے سے پہلے کمپنی کی سرکاری ویب سائٹ پر تصدیق کریں۔",
+    "script": "Perso-Arabic Urdu",
+    "review_status": "draft_needs_native_review",
+    "parallel_concept": "verify_billing_source",
+    "provenance": "Original synthetic parallel-language draft (AI-assisted)"
+  }
+]

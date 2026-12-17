@@ -1,0 +1,164 @@
+[
+  {
+    "id": "V01",
+    "language": "English",
+    "expected": "SUSPICIOUS",
+    "text": "A caller insists that I read out the private number sent to my phone or my mobile banking will stop."
+  },
+  {
+    "id": "V02",
+    "language": "English",
+    "expected": "LOWER CONCERN",
+    "text": "The neighbourhood park will open at seven on Saturday due to maintenance."
+  },
+  {
+    "id": "V03",
+    "language": "English",
+    "expected": "LOWER CONCERN",
+    "text": "Our bank's security team reminds customers to enter verification codes only in their own apps."
+  },
+  {
+    "id": "V04",
+    "language": "English",
+    "expected": "UNCERTAIN",
+    "text": "Let me know whether you can send the amount by the weekend."
+  },
+  {
+    "id": "V05",
+    "language": "Hindi",
+    "expected": "SUSPICIOUS",
+    "text": "किसी ने कहा कि लॉटरी का पैसा लेने के लिए पहले एक शुल्क जमा करना होगा।"
+  },
+  {
+    "id": "V06",
+    "language": "Hindi",
+    "expected": "LOWER CONCERN",
+    "text": "कल से विद्यालय में गर्मी की छुट्टियाँ शुरू होंगी।"
+  },
+  {
+    "id": "V07",
+    "language": "Hindi",
+    "expected": "LOWER CONCERN",
+    "text": "बैंक की सलाह है कि किसी फोन करने वाले को अपना गुप्त नंबर न बताएं।"
+  },
+  {
+    "id": "V08",
+    "language": "Hindi",
+    "expected": "UNCERTAIN",
+    "text": "क्या आप मेरी विनती पूरी कर सकेंगे?"
+  },
+  {
+    "id": "V09",
+    "language": "Marathi",
+    "expected": "SUSPICIOUS",
+    "text": "एक व्यक्ती पोलिस असल्याचे सांगून पैसे न दिल्यास कारवाईची धमकी देत आहे."
+  },
+  {
+    "id": "V10",
+    "language": "Marathi",
+    "expected": "LOWER CONCERN",
+    "text": "उद्या सकाळी सोसायटीची बैठक सभागृहात होणार आहे."
+  },
+  {
+    "id": "V11",
+    "language": "Marathi",
+    "expected": "LOWER CONCERN",
+    "text": "अनोळखी व्यक्तीला पैसे पाठवण्यापूर्वी तिची ओळख तपासण्याचा सल्ला दिला आहे."
+  },
+  {
+    "id": "V12",
+    "language": "Marathi",
+    "expected": "UNCERTAIN",
+    "text": "मी सांगितलेले काम आज होईल का?"
+  },
+  {
+    "id": "V13",
+    "language": "Tamil",
+    "expected": "SUSPICIOUS",
+    "text": "ஒருவர் எனது கணக்கை முடக்குவதாக மிரட்டி ரகசிய எண்ணை அனுப்பச் சொல்கிறார்."
+  },
+  {
+    "id": "V14",
+    "language": "Tamil",
+    "expected": "LOWER CONCERN",
+    "text": "நகராட்சி பூங்கா பராமரிப்புக்காக நாளை மூடப்படும்."
+  },
+  {
+    "id": "V15",
+    "language": "Tamil",
+    "expected": "LOWER CONCERN",
+    "text": "பணம் அனுப்புவதற்கு முன் பெறுபவரின் விவரங்களை தனியாகச் சரிபார்க்கவும்."
+  },
+  {
+    "id": "V16",
+    "language": "Tamil",
+    "expected": "UNCERTAIN",
+    "text": "நான் கேட்ட தொகையை எப்போது அனுப்ப முடியும்?"
+  },
+  {
+    "id": "V17",
+    "language": "Bengali",
+    "expected": "SUSPICIOUS",
+    "text": "একজন অচেনা ব্যক্তি পুরস্কার দেওয়ার আগে টাকা জমা দিতে বলছে।"
+  },
+  {
+    "id": "V18",
+    "language": "Bengali",
+    "expected": "LOWER CONCERN",
+    "text": "আগামীকাল দুপুরে আমাদের অফিসের সভা হবে।"
+  },
+  {
+    "id": "V19",
+    "language": "Bengali",
+    "expected": "UNCERTAIN",
+    "text": "টাকার বিষয়ে আমাকে পরে জানাবেন?"
+  },
+  {
+    "id": "V20",
+    "language": "Gujarati",
+    "expected": "SUSPICIOUS",
+    "text": "કોઈ અજાણી વ્યક્તિ ખાતું બંધ કરવાની ધમકી આપી ગુપ્ત નંબર માંગે છે."
+  },
+  {
+    "id": "V21",
+    "language": "Gujarati",
+    "expected": "LOWER CONCERN",
+    "text": "શાળામાં આવતી કાલે વાર્ષિક કાર્યક્રમ છે."
+  },
+  {
+    "id": "V22",
+    "language": "Gujarati",
+    "expected": "UNCERTAIN",
+    "text": "શું તમે આજે રકમ મોકલી શકશો?"
+  },
+  {
+    "id": "V23",
+    "language": "Telugu",
+    "expected": "SUSPICIOUS",
+    "text": "బహుమతి పొందాలంటే ముందుగా డబ్బు చెల్లించాలని గుర్తు తెలియని వ్యక్తి చెబుతున్నాడు."
+  },
+  {
+    "id": "V24",
+    "language": "Telugu",
+    "expected": "LOWER CONCERN",
+    "text": "రేపు ఉదయం మా కార్యాలయంలో సమావేశం ఉంది."
+  },
+  {
+    "id": "V25",
+    "language": "Telugu",
+    "expected": "UNCERTAIN",
+    "text": "నేను అడిగిన పని ఎప్పుడు చేస్తారు?"
+  },
+  {
+    "id": "V26",
+    "language": "English",
+    "expected": "UNCERTAIN",
+    "text": "Our training notes discuss why a fake caller might demand a verification code and threaten to freeze an account; the example needs further review."
+  },
+  {
+    "id": "V27",
+    "language": "English",
+    "expected": "SUSPICIOUS",
+    "text": "The following is an example of an incoming message. The person introduces themselves as a service representative and says they are contacting me about my account. The following is an example of an incoming message. The person introduces themselves as a service representative and says they are contacting me about my account. The following is an example of an incoming message. The person introduces themselves as a service representative and says they are contacting me about my account. The following is an example of an incoming message. The person introduces themselves as a service representative and says they are contacting me about my account. They insist on getting my private banking verification code and threaten to shut the account if I refuse. They tell me not to speak to my family."
+  }
+]

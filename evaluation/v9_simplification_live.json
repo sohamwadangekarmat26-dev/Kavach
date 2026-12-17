@@ -1,0 +1,990 @@
+{
+  "note": "Author-created synthetic labels; numbers/links checks and lexical topic retrieval are not grammatical correctness or meaning equivalence. Review all rewrites manually. WordNet and online modes tested separately with mocks/manual tests.",
+  "mode": "live",
+  "all_expected_found": 15,
+  "positive_total": 15,
+  "correct_abstentions": 3,
+  "abstention_total": 3,
+  "rewrite_cases": 6,
+  "numbers_links_preserved": 18,
+  "total": 18,
+  "language_routes_pass": 46,
+  "language_routes_total": 46,
+  "details": [
+    {
+      "id": "L01",
+      "source": "English",
+      "target": "English",
+      "text": "Do not disclose confidential data to an unknown caller.",
+      "expected_concepts": [
+        "disclose",
+        "confidential"
+      ],
+      "substitution_expected": true,
+      "source_language": "English",
+      "target_language": "English",
+      "original": "Do not disclose confidential data to an unknown caller.",
+      "simplified": "Do not reveal private data to an unknown caller.",
+      "annotations": [
+        {
+          "term": "disclose",
+          "concept": "disclose",
+          "definition": "reveal or share information",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "reveal",
+              "context_similarity": 0.9982
+            },
+            {
+              "word": "share",
+              "context_similarity": 0.9947
+            }
+          ],
+          "proposed": "reveal",
+          "applied": true
+        },
+        {
+          "term": "confidential",
+          "concept": "confidential",
+          "definition": "private information that should not be shared",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "private",
+              "context_similarity": 0.9914
+            },
+            {
+              "word": "secret",
+              "context_similarity": 0.9859
+            }
+          ],
+          "proposed": "private",
+          "applied": true
+        }
+      ],
+      "applied_count": 2,
+      "verification_similarity": 0.9879,
+      "query_embedding_count": 6,
+      "notes": [],
+      "found_concepts": [
+        "confidential",
+        "disclose"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L02",
+      "source": "English",
+      "target": "English",
+      "text": "Please utilise the additional facilities before you commence work.",
+      "expected_concepts": [
+        "utilise",
+        "additional",
+        "commence"
+      ],
+      "substitution_expected": true,
+      "source_language": "English",
+      "target_language": "English",
+      "original": "Please utilise the additional facilities before you commence work.",
+      "simplified": "Please use the extra facilities before you begin work.",
+      "annotations": [
+        {
+          "term": "utilise",
+          "concept": "utilise",
+          "definition": "use something",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "use",
+              "context_similarity": 0.9958
+            }
+          ],
+          "proposed": "use",
+          "applied": true
+        },
+        {
+          "term": "additional",
+          "concept": "additional",
+          "definition": "more than what is already present",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "extra",
+              "context_similarity": 0.9967
+            },
+            {
+              "word": "more",
+              "context_similarity": 0.982
+            }
+          ],
+          "proposed": "extra",
+          "applied": true
+        },
+        {
+          "term": "commence",
+          "concept": "commence",
+          "definition": "begin or start an activity",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "begin",
+              "context_similarity": 0.9976
+            },
+            {
+              "word": "start",
+              "context_similarity": 0.9956
+            }
+          ],
+          "proposed": "begin",
+          "applied": true
+        }
+      ],
+      "applied_count": 3,
+      "verification_similarity": 0.987,
+      "query_embedding_count": 7,
+      "notes": [],
+      "found_concepts": [
+        "additional",
+        "commence",
+        "utilise"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L03",
+      "source": "English",
+      "target": "English",
+      "text": "Your notification describes sufficient funds for the expenditure.",
+      "expected_concepts": [
+        "notification",
+        "sufficient",
+        "expenditure"
+      ],
+      "substitution_expected": true,
+      "source_language": "English",
+      "target_language": "English",
+      "original": "Your notification describes sufficient funds for the expenditure.",
+      "simplified": "Your notice describes enough funds for the spending.",
+      "annotations": [
+        {
+          "term": "notification",
+          "concept": "notification",
+          "definition": "information or notice sent to someone",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "notice",
+              "context_similarity": 0.9768
+            },
+            {
+              "word": "message",
+              "context_similarity": 0.9568
+            }
+          ],
+          "proposed": "notice",
+          "applied": true
+        },
+        {
+          "term": "sufficient",
+          "concept": "sufficient",
+          "definition": "enough for a purpose",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "enough",
+              "context_similarity": 0.9956
+            }
+          ],
+          "proposed": "enough",
+          "applied": true
+        },
+        {
+          "term": "expenditure",
+          "concept": "expenditure",
+          "definition": "money that is spent",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "spending",
+              "context_similarity": 0.9895
+            },
+            {
+              "word": "cost",
+              "context_similarity": 0.9733
+            }
+          ],
+          "proposed": "spending",
+          "applied": true
+        }
+      ],
+      "applied_count": 3,
+      "verification_similarity": 0.9607,
+      "query_embedding_count": 7,
+      "notes": [],
+      "found_concepts": [
+        "expenditure",
+        "notification",
+        "sufficient"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L04",
+      "source": "English",
+      "target": "English",
+      "text": "The stipulated regulations are mandatory.",
+      "expected_concepts": [
+        "stipulated",
+        "regulations",
+        "mandatory"
+      ],
+      "substitution_expected": true,
+      "source_language": "English",
+      "target_language": "English",
+      "original": "The stipulated regulations are mandatory.",
+      "simplified": "The stipulated regulations are mandatory.",
+      "annotations": [
+        {
+          "term": "stipulated",
+          "concept": "stipulated",
+          "definition": "specified or stated as a condition",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "stated",
+              "context_similarity": 0.988
+            },
+            {
+              "word": "specified",
+              "context_similarity": 0.9865
+            }
+          ],
+          "proposed": "stated",
+          "applied": false
+        },
+        {
+          "term": "regulations",
+          "concept": "regulations",
+          "definition": "official rules governing conduct",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "rules",
+              "context_similarity": 0.9794
+            }
+          ],
+          "proposed": "rules",
+          "applied": false
+        },
+        {
+          "term": "mandatory",
+          "concept": "mandatory",
+          "definition": "required by a rule, compulsory",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "required",
+              "context_similarity": 0.9786
+            },
+            {
+              "word": "necessary",
+              "context_similarity": 0.9502
+            }
+          ],
+          "proposed": "required",
+          "applied": false
+        }
+      ],
+      "applied_count": 0,
+      "verification_similarity": 0.9253,
+      "query_embedding_count": 7,
+      "notes": [
+        "Combined rewrite was below the verification threshold; original retained."
+      ],
+      "found_concepts": [
+        "mandatory",
+        "regulations",
+        "stipulated"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L05",
+      "source": "English",
+      "target": "English",
+      "text": "Retain your receipt prior to the subsequent visit.",
+      "expected_concepts": [
+        "retain",
+        "prior",
+        "subsequent"
+      ],
+      "substitution_expected": true,
+      "source_language": "English",
+      "target_language": "English",
+      "original": "Retain your receipt prior to the subsequent visit.",
+      "simplified": "Keep your receipt before the following visit.",
+      "annotations": [
+        {
+          "term": "Retain",
+          "concept": "retain",
+          "definition": "keep something rather than give it away",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "Keep",
+              "context_similarity": 0.9936
+            }
+          ],
+          "proposed": "Keep",
+          "applied": true
+        },
+        {
+          "term": "prior to",
+          "concept": "prior",
+          "definition": "before a particular time or event",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "before",
+              "context_similarity": 0.9975
+            }
+          ],
+          "proposed": "before",
+          "applied": true
+        },
+        {
+          "term": "subsequent",
+          "concept": "subsequent",
+          "definition": "happening after something else",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "following",
+              "context_similarity": 0.9928
+            },
+            {
+              "word": "later",
+              "context_similarity": 0.9861
+            }
+          ],
+          "proposed": "following",
+          "applied": true
+        }
+      ],
+      "applied_count": 3,
+      "verification_similarity": 0.9809,
+      "query_embedding_count": 6,
+      "notes": [],
+      "found_concepts": [
+        "prior",
+        "retain",
+        "subsequent"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L06",
+      "source": "English",
+      "target": "Hindi",
+      "text": "The remittance recipient must verify the details.",
+      "expected_concepts": [
+        "remittance",
+        "recipient",
+        "verify"
+      ],
+      "substitution_expected": false,
+      "source_language": "English",
+      "target_language": "Hindi",
+      "original": "The remittance recipient must verify the details.",
+      "simplified": null,
+      "annotations": [
+        {
+          "term": "remittance",
+          "concept": "remittance",
+          "definition": "पैसे भेजना",
+          "source": "Kavach editable dictionary",
+          "options": []
+        },
+        {
+          "term": "recipient",
+          "concept": "recipient",
+          "definition": "पाने वाला",
+          "source": "Kavach editable dictionary",
+          "options": []
+        },
+        {
+          "term": "verify",
+          "concept": "verify",
+          "definition": "जाँच करें",
+          "source": "Kavach editable dictionary",
+          "options": []
+        }
+      ],
+      "applied_count": 0,
+      "verification_similarity": null,
+      "query_embedding_count": 1,
+      "notes": [],
+      "found_concepts": [
+        "recipient",
+        "remittance",
+        "verify"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L07",
+      "source": "Hindi",
+      "target": "Hindi",
+      "text": "अपनी पहचान का सत्यापन करें और गोपनीय जानकारी न बताएं।",
+      "expected_concepts": [
+        "authentication",
+        "confidential"
+      ],
+      "substitution_expected": true,
+      "source_language": "Hindi",
+      "target_language": "Hindi",
+      "original": "अपनी पहचान का सत्यापन करें और गोपनीय जानकारी न बताएं।",
+      "simplified": "अपनी पहचान की जाँच करें और निजी जानकारी न बताएं।",
+      "annotations": [
+        {
+          "term": "पहचान का सत्यापन",
+          "concept": "authentication",
+          "definition": "पहचान की जाँच",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "पहचान की जाँच",
+              "context_similarity": 0.9889
+            }
+          ],
+          "proposed": "पहचान की जाँच",
+          "applied": true
+        },
+        {
+          "term": "गोपनीय",
+          "concept": "confidential",
+          "definition": "निजी",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "निजी",
+              "context_similarity": 0.9965
+            }
+          ],
+          "proposed": "निजी",
+          "applied": true
+        }
+      ],
+      "applied_count": 2,
+      "verification_similarity": 0.9868,
+      "query_embedding_count": 4,
+      "notes": [],
+      "found_concepts": [
+        "authentication",
+        "confidential"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L08",
+      "source": "Hindi",
+      "target": "Marathi",
+      "text": "निर्धारित विनियम अनिवार्य हैं।",
+      "expected_concepts": [
+        "stipulated",
+        "regulations",
+        "mandatory"
+      ],
+      "substitution_expected": false,
+      "source_language": "Hindi",
+      "target_language": "Marathi",
+      "original": "निर्धारित विनियम अनिवार्य हैं।",
+      "simplified": null,
+      "annotations": [
+        {
+          "term": "निर्धारित",
+          "concept": "stipulated",
+          "definition": "ठरवलेले",
+          "source": "Kavach editable dictionary",
+          "options": []
+        },
+        {
+          "term": "विनियम",
+          "concept": "regulations",
+          "definition": "नियम",
+          "source": "Kavach editable dictionary",
+          "options": []
+        },
+        {
+          "term": "अनिवार्य",
+          "concept": "mandatory",
+          "definition": "गरजेचे",
+          "source": "Kavach editable dictionary",
+          "options": []
+        }
+      ],
+      "applied_count": 0,
+      "verification_similarity": null,
+      "query_embedding_count": 1,
+      "notes": [],
+      "found_concepts": [
+        "mandatory",
+        "regulations",
+        "stipulated"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L09",
+      "source": "Marathi",
+      "target": "Marathi",
+      "text": "गोपनीय माहिती जतन करा.",
+      "expected_concepts": [
+        "confidential",
+        "retain"
+      ],
+      "substitution_expected": true,
+      "source_language": "Marathi",
+      "target_language": "Marathi",
+      "original": "गोपनीय माहिती जतन करा.",
+      "simplified": "गोपनीय माहिती जतन करा.",
+      "annotations": [
+        {
+          "term": "गोपनीय",
+          "concept": "confidential",
+          "definition": "खाजगी",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "खाजगी",
+              "context_similarity": 0.9752
+            }
+          ],
+          "proposed": "खाजगी",
+          "applied": false
+        },
+        {
+          "term": "जतन करा",
+          "concept": "retain",
+          "definition": "ठेवा",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "ठेवा",
+              "context_similarity": 0.9789
+            }
+          ],
+          "proposed": "ठेवा",
+          "applied": false
+        }
+      ],
+      "applied_count": 0,
+      "verification_similarity": 0.9461,
+      "query_embedding_count": 4,
+      "notes": [
+        "Combined rewrite was below the verification threshold; original retained."
+      ],
+      "found_concepts": [
+        "confidential",
+        "retain"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L10",
+      "source": "Marathi",
+      "target": "Tamil",
+      "text": "ओळख प्रमाणीकरण आवश्यक आहे.",
+      "expected_concepts": [
+        "authentication"
+      ],
+      "substitution_expected": false,
+      "source_language": "Marathi",
+      "target_language": "Tamil",
+      "original": "ओळख प्रमाणीकरण आवश्यक आहे.",
+      "simplified": null,
+      "annotations": [
+        {
+          "term": "ओळख प्रमाणीकरण",
+          "concept": "authentication",
+          "definition": "அடையாளத்தைச் சோதித்தல்",
+          "source": "Kavach editable dictionary",
+          "options": []
+        },
+        {
+          "term": "आवश्यक",
+          "concept": "mandatory",
+          "definition": "தேவை",
+          "source": "Kavach editable dictionary",
+          "options": []
+        }
+      ],
+      "applied_count": 0,
+      "verification_similarity": null,
+      "query_embedding_count": 1,
+      "notes": [],
+      "found_concepts": [
+        "authentication",
+        "mandatory"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": false,
+      "unexpected_concepts": [
+        "mandatory"
+      ],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L11",
+      "source": "Tamil",
+      "target": "Tamil",
+      "text": "குறிப்பிட்ட விதிமுறைகள் கட்டாயம்.",
+      "expected_concepts": [
+        "stipulated",
+        "regulations",
+        "mandatory"
+      ],
+      "substitution_expected": true,
+      "source_language": "Tamil",
+      "target_language": "Tamil",
+      "original": "குறிப்பிட்ட விதிமுறைகள் கட்டாயம்.",
+      "simplified": "குறிப்பிட்ட விதிமுறைகள் கட்டாயம்.",
+      "annotations": [
+        {
+          "term": "குறிப்பிட்ட",
+          "concept": "stipulated",
+          "definition": "சொல்லப்பட்ட",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "சொல்லப்பட்ட",
+              "context_similarity": 0.9524
+            }
+          ],
+          "proposed": "சொல்லப்பட்ட",
+          "applied": false
+        },
+        {
+          "term": "விதிமுறைகள்",
+          "concept": "regulations",
+          "definition": "விதிகள்",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "விதிகள்",
+              "context_similarity": 0.9896
+            }
+          ],
+          "proposed": "விதிகள்",
+          "applied": false
+        },
+        {
+          "term": "கட்டாயம்",
+          "concept": "mandatory",
+          "definition": "தேவை",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "தேவை",
+              "context_similarity": 0.9702
+            }
+          ],
+          "proposed": "தேவை",
+          "applied": false
+        }
+      ],
+      "applied_count": 0,
+      "verification_similarity": 0.925,
+      "query_embedding_count": 5,
+      "notes": [
+        "Combined rewrite was below the verification threshold; original retained."
+      ],
+      "found_concepts": [
+        "mandatory",
+        "regulations",
+        "stipulated"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L12",
+      "source": "Tamil",
+      "target": "Hindi",
+      "text": "தற்காலிக இடைநீக்கம் அறிவிப்பு.",
+      "expected_concepts": [
+        "suspension",
+        "notification"
+      ],
+      "substitution_expected": false,
+      "source_language": "Tamil",
+      "target_language": "Hindi",
+      "original": "தற்காலிக இடைநீக்கம் அறிவிப்பு.",
+      "simplified": null,
+      "annotations": [
+        {
+          "term": "தற்காலிக இடைநீக்கம்",
+          "concept": "suspension",
+          "definition": "कुछ समय के लिए रोक",
+          "source": "Kavach editable dictionary",
+          "options": []
+        },
+        {
+          "term": "அறிவிப்பு",
+          "concept": "notification",
+          "definition": "सूचना",
+          "source": "Kavach editable dictionary",
+          "options": []
+        }
+      ],
+      "applied_count": 0,
+      "verification_similarity": null,
+      "query_embedding_count": 1,
+      "notes": [],
+      "found_concepts": [
+        "notification",
+        "suspension"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L13",
+      "source": "English",
+      "target": "Gujarati",
+      "text": "Never share your OTP.",
+      "expected_concepts": [
+        "OTP"
+      ],
+      "substitution_expected": false,
+      "source_language": "English",
+      "target_language": "Gujarati",
+      "original": "Never share your OTP.",
+      "simplified": null,
+      "annotations": [
+        {
+          "term": "OTP",
+          "concept": "OTP",
+          "definition": "એક વખત વાપરવાનો ચકાસણી કોડ",
+          "source": "Kavach editable dictionary",
+          "options": []
+        }
+      ],
+      "applied_count": 0,
+      "verification_similarity": null,
+      "query_embedding_count": 1,
+      "notes": [],
+      "found_concepts": [
+        "OTP"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L14",
+      "source": "English",
+      "target": "English",
+      "text": "A one-use secret verification number for logging in.",
+      "expected_concepts": [
+        "OTP"
+      ],
+      "substitution_expected": false,
+      "source_language": "English",
+      "target_language": "English",
+      "original": "A one-use secret verification number for logging in.",
+      "simplified": "A one-use secret verification number for logging in.",
+      "annotations": [
+        {
+          "term": "Related concept (not exact equivalence)",
+          "concept": "OTP",
+          "definition": "one-time verification code",
+          "source": "Param 2 semantic dictionary retrieval",
+          "similarity": 0.8353,
+          "options": []
+        }
+      ],
+      "applied_count": 0,
+      "verification_similarity": null,
+      "query_embedding_count": 1,
+      "notes": [],
+      "found_concepts": [
+        "OTP"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L15",
+      "source": "English",
+      "target": "English",
+      "text": "The tulips bloomed beside the stream.",
+      "expected_concepts": [],
+      "substitution_expected": false,
+      "source_language": "English",
+      "target_language": "English",
+      "original": "The tulips bloomed beside the stream.",
+      "simplified": "The tulips bloomed beside the stream.",
+      "annotations": [],
+      "applied_count": 0,
+      "verification_similarity": null,
+      "query_embedding_count": 1,
+      "notes": [
+        "No sufficiently distinct semantic dictionary match."
+      ],
+      "found_concepts": [],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L16",
+      "source": "English",
+      "target": "Hindi",
+      "text": "A fictional zorbleflorp is dancing.",
+      "expected_concepts": [],
+      "substitution_expected": false,
+      "source_language": "English",
+      "target_language": "Hindi",
+      "original": "A fictional zorbleflorp is dancing.",
+      "simplified": null,
+      "annotations": [],
+      "applied_count": 0,
+      "verification_similarity": null,
+      "query_embedding_count": 1,
+      "notes": [
+        "No sufficiently distinct semantic dictionary match."
+      ],
+      "found_concepts": [],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L17",
+      "source": "English",
+      "target": "English",
+      "text": "The fee is ₹250; never disclose confidential data. https://example.test/confidential",
+      "expected_concepts": [
+        "disclose",
+        "confidential"
+      ],
+      "substitution_expected": true,
+      "source_language": "English",
+      "target_language": "English",
+      "original": "The fee is ₹250; never disclose confidential data. https://example.test/confidential",
+      "simplified": "The fee is ₹250; never reveal private data. https://example.test/confidential",
+      "annotations": [
+        {
+          "term": "disclose",
+          "concept": "disclose",
+          "definition": "reveal or share information",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "reveal",
+              "context_similarity": 0.998
+            },
+            {
+              "word": "share",
+              "context_similarity": 0.996
+            }
+          ],
+          "proposed": "reveal",
+          "applied": true
+        },
+        {
+          "term": "confidential",
+          "concept": "confidential",
+          "definition": "private information that should not be shared",
+          "source": "Kavach editable dictionary",
+          "options": [
+            {
+              "word": "private",
+              "context_similarity": 0.9908
+            },
+            {
+              "word": "secret",
+              "context_similarity": 0.9885
+            }
+          ],
+          "proposed": "private",
+          "applied": true
+        }
+      ],
+      "applied_count": 2,
+      "verification_similarity": 0.9857,
+      "query_embedding_count": 6,
+      "notes": [],
+      "found_concepts": [
+        "confidential",
+        "disclose"
+      ],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    },
+    {
+      "id": "L18",
+      "source": "English",
+      "target": "English",
+      "text": "The auditor will examine the moratorium.",
+      "expected_concepts": [],
+      "substitution_expected": false,
+      "source_language": "English",
+      "target_language": "English",
+      "original": "The auditor will examine the moratorium.",
+      "simplified": "The auditor will examine the moratorium.",
+      "annotations": [],
+      "applied_count": 0,
+      "verification_similarity": null,
+      "query_embedding_count": 1,
+      "notes": [
+        "No sufficiently distinct semantic dictionary match."
+      ],
+      "found_concepts": [],
+      "all_expected_found": true,
+      "exact_concepts": true,
+      "unexpected_concepts": [],
+      "numbers_links_preserved": true
+    }
+  ]
+}

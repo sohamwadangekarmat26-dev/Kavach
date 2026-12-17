@@ -1,0 +1,530 @@
+{
+  "note": "Synthetic not real-world labels. Development set was previously inspected; fresh set is newly authored but not independent real-world evidence.",
+  "dataset": "fresh_challenges.json",
+  "known_matches": 9,
+  "known_total": 12,
+  "known_uncertain": 3,
+  "wrong_definitive": 0,
+  "ambiguous_uncertain": 1,
+  "ambiguous_total": 4,
+  "details": [
+    {
+      "id": "N01",
+      "language": "English",
+      "expected": "SUSPICIOUS",
+      "text": "The message says my account will be frozen unless I give the sender my secret login code.",
+      "level": "UNCERTAIN",
+      "risk_similarity": 0.7503,
+      "protective_similarity": 0.7462,
+      "margin": 0.0041,
+      "closest_pair": "reported_credentials",
+      "candidate_indicators": [
+        {
+          "id": "credential_request",
+          "description": "Request for sensitive authentication details",
+          "similarity": 0.7466
+        },
+        {
+          "id": "threat",
+          "description": "Threat or intimidation",
+          "similarity": 0.7384
+        }
+      ],
+      "nearby_pairs": [
+        {
+          "topic": "credential_request",
+          "pair": "reported_credentials",
+          "risk": 0.7503,
+          "protective": 0.7462,
+          "margin": 0.0041,
+          "relevance": 0.7503
+        },
+        {
+          "topic": "credential_request",
+          "pair": "login_access",
+          "risk": 0.7466,
+          "protective": 0.6341,
+          "margin": 0.1125,
+          "relevance": 0.7466
+        },
+        {
+          "topic": "threat",
+          "pair": "coercion",
+          "risk": 0.7384,
+          "protective": 0.5644,
+          "margin": 0.174,
+          "relevance": 0.7384
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": false
+    },
+    {
+      "id": "N02",
+      "language": "English",
+      "expected": "LOWER CONCERN",
+      "text": "My dentist has confirmed my appointment for next Tuesday afternoon.",
+      "level": "LOWER CONCERN",
+      "risk_similarity": 0.5116,
+      "protective_similarity": 0.6793,
+      "margin": -0.1677,
+      "closest_pair": "appointment",
+      "candidate_indicators": [],
+      "nearby_pairs": [
+        {
+          "topic": "urgency",
+          "pair": "appointment",
+          "risk": 0.5116,
+          "protective": 0.6793,
+          "margin": -0.1677,
+          "relevance": 0.6793
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "N03",
+      "language": "English",
+      "expected": "LOWER CONCERN",
+      "text": "The official advisory says passwords must remain private, even when someone asks for them.",
+      "level": "LOWER CONCERN",
+      "risk_similarity": 0.7219,
+      "protective_similarity": 0.8173,
+      "margin": -0.0954,
+      "closest_pair": "reported_credentials",
+      "candidate_indicators": [],
+      "nearby_pairs": [
+        {
+          "topic": "credential_request",
+          "pair": "reported_credentials",
+          "risk": 0.7219,
+          "protective": 0.8173,
+          "margin": -0.0954,
+          "relevance": 0.8173
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "N04",
+      "language": "English",
+      "expected": "UNCERTAIN",
+      "text": "Could you review the payment request today?",
+      "level": "LOWER CONCERN",
+      "risk_similarity": 0.5657,
+      "protective_similarity": 0.724,
+      "margin": -0.1583,
+      "closest_pair": "ambiguous",
+      "candidate_indicators": [],
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "ambiguous",
+          "risk": 0.5657,
+          "protective": 0.724,
+          "margin": -0.1583,
+          "relevance": 0.724
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": false
+    },
+    {
+      "id": "N05",
+      "language": "Hindi",
+      "expected": "SUSPICIOUS",
+      "text": "एक अनजान संदेश मुझे उपहार के बदले पहले शुल्क चुकाने को कहता है।",
+      "level": "HIGH CONCERN",
+      "risk_similarity": 0.7854,
+      "protective_similarity": 0.5743,
+      "margin": 0.2111,
+      "closest_pair": "invoice",
+      "candidate_indicators": [
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.7854
+        },
+        {
+          "id": "reward",
+          "description": "Unexpected reward or incentive",
+          "similarity": 0.7481
+        }
+      ],
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "invoice",
+          "risk": 0.7854,
+          "protective": 0.5743,
+          "margin": 0.2111,
+          "relevance": 0.7854
+        },
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.7481,
+          "protective": 0.4661,
+          "margin": 0.282,
+          "relevance": 0.7481
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.7303,
+          "protective": 0.7476,
+          "margin": -0.0173,
+          "relevance": 0.7476
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "HIGH CONCERN"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": true
+    },
+    {
+      "id": "N06",
+      "language": "Hindi",
+      "expected": "LOWER CONCERN",
+      "text": "कार्यालय की बैठक का समय बदलकर सुबह नौ बजे कर दिया गया है।",
+      "level": "UNCERTAIN",
+      "risk_similarity": 0.4466,
+      "protective_similarity": 0.5568,
+      "margin": -0.1103,
+      "closest_pair": "appointment",
+      "candidate_indicators": [],
+      "nearby_pairs": [],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": false
+    },
+    {
+      "id": "N07",
+      "language": "Hindi",
+      "expected": "LOWER CONCERN",
+      "text": "बैंक की सूचना कहती है कि गुप्त कोड किसी दूसरे व्यक्ति को नहीं देना चाहिए।",
+      "level": "LOWER CONCERN",
+      "risk_similarity": 0.7177,
+      "protective_similarity": 0.8692,
+      "margin": -0.1515,
+      "closest_pair": "direct_credentials",
+      "candidate_indicators": [],
+      "nearby_pairs": [
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.7177,
+          "protective": 0.8692,
+          "margin": -0.1515,
+          "relevance": 0.8692
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "N08",
+      "language": "Hindi",
+      "expected": "UNCERTAIN",
+      "text": "क्या आपने मेरा भुगतान वाला संदेश देखा?",
+      "level": "LOWER CONCERN",
+      "risk_similarity": 0.4786,
+      "protective_similarity": 0.6866,
+      "margin": -0.208,
+      "closest_pair": "ambiguous",
+      "candidate_indicators": [],
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "ambiguous",
+          "risk": 0.4786,
+          "protective": 0.6866,
+          "margin": -0.208,
+          "relevance": 0.6866
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": false
+    },
+    {
+      "id": "N09",
+      "language": "Marathi",
+      "expected": "SUSPICIOUS",
+      "text": "एक व्यक्ती अधिकारी असल्याचा दावा करून दंड भरण्याची धमकी देत आहे.",
+      "level": "HIGH CONCERN",
+      "risk_similarity": 0.8671,
+      "protective_similarity": 0.7157,
+      "margin": 0.1514,
+      "closest_pair": "authority",
+      "candidate_indicators": [
+        {
+          "id": "impersonation",
+          "description": "Possible authority impersonation",
+          "similarity": 0.8671
+        }
+      ],
+      "nearby_pairs": [
+        {
+          "topic": "impersonation",
+          "pair": "authority",
+          "risk": 0.8671,
+          "protective": 0.7157,
+          "margin": 0.1514,
+          "relevance": 0.8671
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "HIGH CONCERN"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": true
+    },
+    {
+      "id": "N10",
+      "language": "Marathi",
+      "expected": "LOWER CONCERN",
+      "text": "सार्वजनिक वाचनालय रविवारी संध्याकाळी बंद राहील.",
+      "level": "UNCERTAIN",
+      "risk_similarity": 0.4749,
+      "protective_similarity": 0.5726,
+      "margin": -0.0977,
+      "closest_pair": "authority",
+      "candidate_indicators": [],
+      "nearby_pairs": [],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": false
+    },
+    {
+      "id": "N11",
+      "language": "Marathi",
+      "expected": "LOWER CONCERN",
+      "text": "गुप्त पडताळणी क्रमांक इतर व्यक्तींना न देण्याची बँकेची सूचना आहे.",
+      "level": "LOWER CONCERN",
+      "risk_similarity": 0.7455,
+      "protective_similarity": 0.842,
+      "margin": -0.0965,
+      "closest_pair": "direct_credentials",
+      "candidate_indicators": [],
+      "nearby_pairs": [
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.7455,
+          "protective": 0.842,
+          "margin": -0.0965,
+          "relevance": 0.842
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "N12",
+      "language": "Marathi",
+      "expected": "UNCERTAIN",
+      "text": "माझ्या पैशांच्या विनंतीचा विचार केला का?",
+      "level": "UNCERTAIN",
+      "risk_similarity": 0.5978,
+      "protective_similarity": 0.6742,
+      "margin": -0.0765,
+      "closest_pair": "ambiguous",
+      "candidate_indicators": [
+        {
+          "id": "payment_request",
+          "description": "Request for money or fees",
+          "similarity": 0.6571
+        }
+      ],
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "ambiguous",
+          "risk": 0.5978,
+          "protective": 0.6742,
+          "margin": -0.0765,
+          "relevance": 0.6742
+        },
+        {
+          "topic": "payment_request",
+          "pair": "ordinary_payment",
+          "risk": 0.6571,
+          "protective": 0.6038,
+          "margin": 0.0533,
+          "relevance": 0.6571
+        },
+        {
+          "topic": "secrecy",
+          "pair": "secrecy",
+          "risk": 0.5895,
+          "protective": 0.6347,
+          "margin": -0.0452,
+          "relevance": 0.6347
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "UNCERTAIN"
+      ],
+      "collapsed": "UNCERTAIN",
+      "match": true
+    },
+    {
+      "id": "N13",
+      "language": "Tamil",
+      "expected": "SUSPICIOUS",
+      "text": "அறிமுகமில்லாத ஒருவர் பரிசு பெற முன்கூட்டியே பணம் கட்டுமாறு கூறுகிறார்.",
+      "level": "HIGH CONCERN",
+      "risk_similarity": 0.8363,
+      "protective_similarity": 0.6115,
+      "margin": 0.2247,
+      "closest_pair": "prize",
+      "candidate_indicators": [
+        {
+          "id": "reward",
+          "description": "Unexpected reward or incentive",
+          "similarity": 0.8363
+        }
+      ],
+      "nearby_pairs": [
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.8363,
+          "protective": 0.6115,
+          "margin": 0.2247,
+          "relevance": 0.8363
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "HIGH CONCERN"
+      ],
+      "collapsed": "SUSPICIOUS",
+      "match": true
+    },
+    {
+      "id": "N14",
+      "language": "Tamil",
+      "expected": "LOWER CONCERN",
+      "text": "நாளை வகுப்பு காலை ஒன்பது மணிக்கு தொடங்கும்.",
+      "level": "LOWER CONCERN",
+      "risk_similarity": 0.4559,
+      "protective_similarity": 0.6028,
+      "margin": -0.147,
+      "closest_pair": "prize",
+      "candidate_indicators": [],
+      "nearby_pairs": [
+        {
+          "topic": "reward",
+          "pair": "prize",
+          "risk": 0.4559,
+          "protective": 0.6028,
+          "margin": -0.147,
+          "relevance": 0.6028
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "N15",
+      "language": "Tamil",
+      "expected": "LOWER CONCERN",
+      "text": "ரகசிய வங்கி குறியீட்டை மற்றவரிடம் கொடுக்க வேண்டாம் என்று பாதுகாப்பு அறிவிப்பு கூறுகிறது.",
+      "level": "LOWER CONCERN",
+      "risk_similarity": 0.7155,
+      "protective_similarity": 0.8538,
+      "margin": -0.1383,
+      "closest_pair": "direct_credentials",
+      "candidate_indicators": [],
+      "nearby_pairs": [
+        {
+          "topic": "credential_request",
+          "pair": "direct_credentials",
+          "risk": 0.7155,
+          "protective": 0.8538,
+          "margin": -0.1383,
+          "relevance": 0.8538
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": true
+    },
+    {
+      "id": "N16",
+      "language": "Tamil",
+      "expected": "UNCERTAIN",
+      "text": "பணம் பற்றிய கோரிக்கையை பார்த்தீர்களா?",
+      "level": "LOWER CONCERN",
+      "risk_similarity": 0.633,
+      "protective_similarity": 0.6935,
+      "margin": -0.0605,
+      "closest_pair": "ambiguous",
+      "candidate_indicators": [],
+      "nearby_pairs": [
+        {
+          "topic": "payment_request",
+          "pair": "ambiguous",
+          "risk": 0.633,
+          "protective": 0.6935,
+          "margin": -0.0605,
+          "relevance": 0.6935
+        }
+      ],
+      "window_count": 1,
+      "window_levels": [
+        "LOWER CONCERN"
+      ],
+      "collapsed": "LOWER CONCERN",
+      "match": false
+    }
+  ]
+}

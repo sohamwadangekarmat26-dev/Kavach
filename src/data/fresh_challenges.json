@@ -1,0 +1,18 @@
+[
+{"id":"N01","language":"English","expected":"SUSPICIOUS","text":"The message says my account will be frozen unless I give the sender my secret login code."},
+{"id":"N02","language":"English","expected":"LOWER CONCERN","text":"My dentist has confirmed my appointment for next Tuesday afternoon."},
+{"id":"N03","language":"English","expected":"LOWER CONCERN","text":"The official advisory says passwords must remain private, even when someone asks for them."},
+{"id":"N04","language":"English","expected":"UNCERTAIN","text":"Could you review the payment request today?"},
+{"id":"N05","language":"Hindi","expected":"SUSPICIOUS","text":"एक अनजान संदेश मुझे उपहार के बदले पहले शुल्क चुकाने को कहता है।"},
+{"id":"N06","language":"Hindi","expected":"LOWER CONCERN","text":"कार्यालय की बैठक का समय बदलकर सुबह नौ बजे कर दिया गया है।"},
+{"id":"N07","language":"Hindi","expected":"LOWER CONCERN","text":"बैंक की सूचना कहती है कि गुप्त कोड किसी दूसरे व्यक्ति को नहीं देना चाहिए।"},
+{"id":"N08","language":"Hindi","expected":"UNCERTAIN","text":"क्या आपने मेरा भुगतान वाला संदेश देखा?"},
+{"id":"N09","language":"Marathi","expected":"SUSPICIOUS","text":"एक व्यक्ती अधिकारी असल्याचा दावा करून दंड भरण्याची धमकी देत आहे."},
+{"id":"N10","language":"Marathi","expected":"LOWER CONCERN","text":"सार्वजनिक वाचनालय रविवारी संध्याकाळी बंद राहील."},
+{"id":"N11","language":"Marathi","expected":"LOWER CONCERN","text":"गुप्त पडताळणी क्रमांक इतर व्यक्तींना न देण्याची बँकेची सूचना आहे."},
+{"id":"N12","language":"Marathi","expected":"UNCERTAIN","text":"माझ्या पैशांच्या विनंतीचा विचार केला का?"},
+{"id":"N13","language":"Tamil","expected":"SUSPICIOUS","text":"அறிமுகமில்லாத ஒருவர் பரிசு பெற முன்கூட்டியே பணம் கட்டுமாறு கூறுகிறார்."},
+{"id":"N14","language":"Tamil","expected":"LOWER CONCERN","text":"நாளை வகுப்பு காலை ஒன்பது மணிக்கு தொடங்கும்."},
+{"id":"N15","language":"Tamil","expected":"LOWER CONCERN","text":"ரகசிய வங்கி குறியீட்டை மற்றவரிடம் கொடுக்க வேண்டாம் என்று பாதுகாப்பு அறிவிப்பு கூறுகிறது."},
+{"id":"N16","language":"Tamil","expected":"UNCERTAIN","text":"பணம் பற்றிய கோரிக்கையை பார்த்தீர்களா?"}
+]
